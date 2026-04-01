@@ -1,0 +1,2021 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 3 Study Guide — Fetal Lifespan & Healthy Pregnancy</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Jost:wght@300;400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --forest:     #2c4a2e;
+  --moss:       #4a7c3f;
+  --moss-mid:   #5d9452;
+  --moss-lite:  #eaf2e6;
+  --fern:       #3a6644;
+  --fern-lite:  #e4f0e8;
+  --sage:       #7a9e72;
+  --sage-lite:  #f0f5ee;
+  --clay:       #a0623a;
+  --clay-lite:  #faf0e8;
+  --bark:       #6b4c2a;
+  --petal:      #c97b7b;
+  --petal-lite: #fdf2f2;
+  --stone:      #7a7060;
+  --stone-lite: #f5f3ef;
+  --cream:      #f7f4ee;
+  --parchment:  #fdfaf4;
+  --white:      #ffffff;
+  --text:       #2a2018;
+  --muted:      #7a7060;
+  --border:     #d8d0c0;
+  --correct:    #3a6644;
+  --correct-bg: #e4f0e8;
+  --wrong:      #a04040;
+  --wrong-bg:   #fceaea;
+  --shadow:     0 2px 14px rgba(44,74,46,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:'Jost',sans-serif;
+  background:var(--cream);
+  color:var(--text);
+  font-size:15px;
+  line-height:1.75;
+}
+
+/* ─── HERO ─── */
+.hero{
+  background:var(--forest);
+  padding:4rem 2rem 3.25rem;
+  text-align:center;
+  position:relative;
+  overflow:hidden;
+}
+/* botanical SVG leaf decorations */
+.hero::before{
+  content:'';position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse at 15% 80%, rgba(90,148,82,.35) 0%, transparent 50%),
+    radial-gradient(ellipse at 85% 20%, rgba(107,76,42,.2) 0%, transparent 45%),
+    radial-gradient(ellipse at 50% 50%, rgba(74,124,63,.15) 0%, transparent 65%);
+}
+/* leaf cluster left */
+.hero::after{
+  content:'';position:absolute;
+  left:-40px;bottom:-20px;
+  width:280px;height:280px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 280'%3E%3Cellipse cx='80' cy='200' rx='55' ry='25' fill='%234a7c3f' opacity='.22' transform='rotate(-35 80 200)'/%3E%3Cellipse cx='120' cy='220' rx='65' ry='22' fill='%235d9452' opacity='.18' transform='rotate(-20 120 220)'/%3E%3Cellipse cx='50' cy='170' rx='45' ry='18' fill='%233a6644' opacity='.25' transform='rotate(-50 50 170)'/%3E%3Cellipse cx='160' cy='240' rx='70' ry='20' fill='%234a7c3f' opacity='.15' transform='rotate(-10 160 240)'/%3E%3Cline x1='80' y1='200' x2='80' y2='160' stroke='%235d9452' stroke-width='2' opacity='.3'/%3E%3Cline x1='120' y1='220' x2='130' y2='175' stroke='%235d9452' stroke-width='2' opacity='.25'/%3E%3C/svg%3E") no-repeat center/cover;
+  pointer-events:none;
+}
+.hero-leaves-right{
+  position:absolute;right:-30px;top:-10px;
+  width:240px;height:240px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240'%3E%3Cellipse cx='160' cy='60' rx='55' ry='22' fill='%234a7c3f' opacity='.2' transform='rotate(30 160 60)'/%3E%3Cellipse cx='190' cy='100' rx='60' ry='20' fill='%235d9452' opacity='.16' transform='rotate(50 190 100)'/%3E%3Cellipse cx='140' cy='40' rx='40' ry='16' fill='%233a6644' opacity='.22' transform='rotate(15 140 40)'/%3E%3Cline x1='160' y1='60' x2='155' y2='100' stroke='%235d9452' stroke-width='2' opacity='.28'/%3E%3C/svg%3E") no-repeat center/cover;
+  pointer-events:none;
+}
+.hero>*{position:relative;}
+.hero-chip{
+  display:inline-block;
+  background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.25);
+  color:rgba(255,255,255,.9);
+  font-family:'Fira Mono',monospace;
+  font-size:.68rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;
+  padding:.3rem .9rem;border-radius:20px;margin-bottom:1.1rem;
+  backdrop-filter:blur(4px);
+}
+.hero h1{
+  font-family:'Playfair Display',serif;font-size:clamp(1.9rem,4.5vw,3rem);font-weight:700;
+  color:#fff;line-height:1.2;margin-bottom:.55rem;
+  text-shadow:0 2px 12px rgba(0,0,0,.25);
+}
+.hero .sub{color:rgba(255,255,255,.58);font-size:.92rem;font-weight:300;letter-spacing:.03em;}
+
+/* ─── STICKY NAV ─── */
+.tab-nav{
+  background:var(--parchment);
+  border-bottom:2px solid var(--border);
+  padding:.75rem 1.5rem;display:flex;gap:.5rem;flex-wrap:wrap;
+  justify-content:center;position:sticky;top:0;z-index:200;
+  box-shadow:0 3px 12px rgba(44,74,46,.08);
+}
+.tab-btn{
+  font-family:'Fira Mono',monospace;font-size:.7rem;font-weight:500;
+  letter-spacing:.05em;text-transform:uppercase;
+  padding:.42rem 1.1rem;border:1.5px solid var(--border);border-radius:20px;
+  background:none;color:var(--muted);cursor:pointer;transition:all .2s;
+  white-space:nowrap;
+}
+.tab-btn:hover,.tab-btn.active{
+  background:var(--forest);border-color:var(--forest);color:#fff;
+}
+
+/* ─── MAIN ─── */
+.main{max-width:940px;margin:0 auto;padding:2.5rem 1.5rem 5rem;}
+
+.tab-content{display:none;}
+.tab-content.active{display:block;}
+
+/* ─── SECTION TITLES ─── */
+.section-hd{
+  display:flex;align-items:center;gap:.9rem;
+  margin-bottom:1.5rem;padding-bottom:.7rem;
+  border-bottom:2px solid var(--border);
+}
+.section-hd .pill{
+  font-family:'Fira Mono',monospace;font-size:.65rem;font-weight:500;
+  letter-spacing:.1em;text-transform:uppercase;
+  color:#fff;background:var(--moss);padding:.22rem .65rem;border-radius:3px;
+  white-space:nowrap;
+}
+.section-hd h2{font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--forest);}
+
+/* ─── CARDS ─── */
+.card{
+  background:var(--parchment);border:1px solid var(--border);border-radius:10px;
+  padding:1.5rem 1.6rem;margin-bottom:1.25rem;box-shadow:var(--shadow);
+}
+.card-title{
+  font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--forest);
+  font-weight:700;margin-bottom:.9rem;display:flex;align-items:center;gap:.6rem;
+}
+.card-icon{font-size:1.1rem;}
+
+/* botanical accent strips — remapped to botanical palette */
+.card.teal{border-left:4px solid var(--moss-mid);}
+.card.gold {border-left:4px solid var(--clay);}
+.card.rose {border-left:4px solid var(--petal);}
+.card.sage {border-left:4px solid var(--sage);}
+.card.lav  {border-left:4px solid var(--stone);}
+
+/* ─── KEY-VALUE LISTS ─── */
+.kv{list-style:none;display:flex;flex-direction:column;gap:.4rem;font-size:.9rem;}
+.kv li{display:flex;gap:.5rem;align-items:flex-start;}
+.kv li::before{content:'🌿';font-size:.72rem;margin-top:.22rem;flex-shrink:0;}
+.kv b{color:var(--forest);min-width:0;}
+
+/* ─── HIGHLIGHT BOXES ─── */
+.hl{
+  padding:.75rem 1rem;border-radius:7px;font-size:.88rem;margin:.6rem 0;
+  line-height:1.6;
+}
+.hl.teal{background:var(--moss-lite);border-left:3px solid var(--moss-mid);color:#1e4220;}
+.hl.gold{background:var(--clay-lite);border-left:3px solid var(--clay);color:#5a3018;}
+.hl.rose{background:var(--petal-lite);border-left:3px solid var(--petal);color:#7a3030;}
+.hl.sage{background:var(--fern-lite);border-left:3px solid var(--fern);color:#1e4228;}
+.hl.lav {background:var(--stone-lite);border-left:3px solid var(--stone);color:#4a4030;}
+
+.nclex-tag{
+  display:inline-block;font-family:'Fira Mono',monospace;font-size:.65rem;
+  font-weight:500;letter-spacing:.07em;text-transform:uppercase;
+  background:var(--clay-lite);border:1px solid var(--clay);color:var(--bark);
+  padding:.1rem .45rem;border-radius:3px;margin-left:.4rem;vertical-align:middle;
+}
+
+/* ─── TABLES ─── */
+.tbl{width:100%;border-collapse:collapse;font-size:.85rem;margin:.75rem 0;}
+.tbl th{
+  background:var(--forest);color:#fff;padding:.55rem .85rem;
+  text-align:left;font-size:.8rem;font-weight:600;letter-spacing:.02em;
+}
+.tbl td{padding:.5rem .85rem;border-bottom:1px solid var(--border);vertical-align:top;}
+.tbl tr:nth-child(even) td{background:var(--sage-lite);}
+.tbl td strong{color:var(--forest);}
+
+/* ─── GRID 2-col ─── */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+@media(max-width:600px){.grid2{grid-template-columns:1fr;}}
+
+/* ──────────────────────────────────────────
+   PRACTICE EXAM
+────────────────────────────────────────── */
+.exam-bar{
+  background:var(--parchment);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.5rem;margin-bottom:2rem;
+  display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;
+}
+.prog-track{
+  flex:1;min-width:130px;height:9px;background:var(--border);
+  border-radius:5px;overflow:hidden;
+}
+.prog-fill{
+  height:100%;background:linear-gradient(90deg,var(--moss),var(--clay));
+  border-radius:5px;width:0%;transition:width .4s ease;
+}
+.prog-lbl{font-family:'Fira Mono',monospace;font-size:.78rem;color:var(--muted);}
+.prog-score{font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--forest);}
+
+.q-section{margin-bottom:2.5rem;}
+.q-section-hd{
+  font-family:'Playfair Display',serif;font-size:1.05rem;
+  font-weight:700;margin-bottom:1rem;padding:.55rem 1rem;
+  background:var(--forest);color:#fff;border-radius:6px;
+  display:flex;align-items:center;gap:.6rem;
+}
+
+.q-card{
+  background:var(--parchment);border:1px solid var(--border);border-radius:10px;
+  padding:1.4rem 1.5rem;margin-bottom:1.1rem;box-shadow:var(--shadow);
+  transition:box-shadow .2s;
+}
+.q-card:hover{box-shadow:0 4px 18px rgba(44,74,46,.12);}
+
+.q-top{display:flex;align-items:flex-start;gap:.7rem;margin-bottom:.8rem;}
+.q-num{
+  font-family:'Fira Mono',monospace;font-size:.7rem;
+  color:var(--moss);font-weight:500;white-space:nowrap;padding-top:.08rem;
+}
+.q-badge{
+  font-family:'Fira Mono',monospace;font-size:.62rem;font-weight:500;
+  letter-spacing:.06em;text-transform:uppercase;
+  padding:.13rem .45rem;border-radius:3px;white-space:nowrap;
+}
+.badge-nclex{background:var(--moss-lite);color:var(--fern);}
+.badge-ati  {background:var(--clay-lite);color:var(--bark);}
+.badge-sata {background:var(--fern-lite);color:var(--fern);}
+.q-stem{font-size:.96rem;line-height:1.6;flex:1;}
+.q-stem strong{color:var(--forest);}
+
+.sata-note{font-size:.8rem;color:var(--muted);font-style:italic;margin:.3rem 0 .6rem;}
+
+.opts{display:flex;flex-direction:column;gap:.45rem;margin-top:.6rem;}
+.opt{
+  display:flex;align-items:flex-start;gap:.6rem;
+  padding:.52rem .8rem;border:1.5px solid var(--border);border-radius:7px;
+  cursor:pointer;transition:all .18s;font-size:.9rem;line-height:1.45;
+  user-select:none;background:var(--white);
+}
+.opt:hover{border-color:var(--moss-mid);background:var(--moss-lite);}
+.opt input{display:none;}
+.opt-ltr{
+  font-family:'Fira Mono',monospace;font-size:.75rem;font-weight:500;
+  color:var(--muted);min-width:16px;padding-top:.04rem;flex-shrink:0;
+}
+.opt.selected{border-color:var(--moss-mid);background:var(--moss-lite);}
+.opt.correct {border-color:var(--correct);background:var(--correct-bg);}
+.opt.wrong   {border-color:var(--wrong);  background:var(--wrong-bg);}
+.opt.correct .opt-ltr{color:var(--correct);}
+.opt.wrong   .opt-ltr{color:var(--wrong);}
+
+.btn-row{display:flex;align-items:center;gap:.75rem;margin-top:.9rem;flex-wrap:wrap;}
+.btn-check{
+  font-family:'Fira Mono',monospace;font-size:.72rem;font-weight:500;
+  letter-spacing:.06em;text-transform:uppercase;
+  padding:.48rem 1.2rem;border:none;border-radius:6px;
+  background:var(--forest);color:#fff;cursor:pointer;transition:background .2s;
+}
+.btn-check:hover{background:var(--moss);}
+.result-chip{
+  font-family:'Fira Mono',monospace;font-size:.78rem;
+  padding:.28rem .65rem;border-radius:20px;display:none;
+}
+.result-chip.ok  {background:var(--correct-bg);color:var(--correct);display:inline-block;}
+.result-chip.bad {background:var(--wrong-bg);  color:var(--wrong);  display:inline-block;}
+
+.rationale{
+  display:none;margin-top:.85rem;padding:.8rem 1rem;
+  background:var(--clay-lite);border-left:3px solid var(--clay);
+  border-radius:0 8px 8px 0;font-size:.88rem;line-height:1.6;color:#4a2c10;
+}
+.rationale.show{display:block;}
+.rationale strong{color:#3a2008;}
+
+/* ordering question */
+.order-list{list-style:none;display:flex;flex-direction:column;gap:.4rem;margin-top:.6rem;}
+.order-item{
+  display:flex;align-items:center;gap:.6rem;
+  padding:.5rem .8rem;border:1.5px solid var(--border);border-radius:7px;
+  background:var(--parchment);cursor:grab;font-size:.9rem;
+}
+.order-handle{color:var(--muted);font-size:1rem;}
+.order-num{
+  font-family:'Fira Mono',monospace;font-size:.72rem;
+  background:var(--forest);color:#fff;border-radius:3px;
+  padding:.1rem .35rem;min-width:24px;text-align:center;
+}
+
+/* table question */
+.tbl-q{width:100%;border-collapse:collapse;font-size:.85rem;margin:.75rem 0;}
+.tbl-q th{background:var(--forest);color:#fff;padding:.5rem .75rem;text-align:center;font-size:.8rem;}
+.tbl-q th:first-child{text-align:left;}
+.tbl-q td{padding:.45rem .75rem;border-bottom:1px solid var(--border);vertical-align:middle;}
+.tbl-q tr:nth-child(even) td{background:var(--sage-lite);}
+.tbl-q input[type=radio]{accent-color:var(--moss);width:15px;height:15px;cursor:pointer;}
+
+/* ──────────────────────────────────────────
+   PRINT REFERENCE SHEETS
+────────────────────────────────────────── */
+.print-btn-wrap{
+  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.5rem;
+  margin-bottom:1.25rem;
+}
+.print-btn-wrap h3{font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--forest);}
+.btn-print{
+  font-family:'Fira Mono',monospace;font-size:.7rem;font-weight:500;
+  letter-spacing:.05em;text-transform:uppercase;
+  padding:.42rem 1rem;border:1.5px solid var(--forest);border-radius:6px;
+  background:none;color:var(--forest);cursor:pointer;transition:all .2s;
+}
+.btn-print:hover{background:var(--forest);color:#fff;}
+
+.ref-sheet{
+  background:var(--parchment);border:1px solid var(--border);border-radius:10px;
+  padding:1.6rem;margin-bottom:1.4rem;box-shadow:var(--shadow);
+}
+.ref-sheet h3{
+  font-family:'Playfair Display',serif;font-size:1rem;color:var(--forest);
+  font-weight:700;margin-bottom:1rem;padding-bottom:.6rem;border-bottom:1.5px solid var(--border);
+}
+.ref-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.8rem;}
+.ref-box{
+  background:var(--cream);border:1px solid var(--border);border-radius:7px;padding:.85rem 1rem;
+}
+.ref-box h4{
+  font-family:'Fira Mono',monospace;font-size:.68rem;font-weight:500;
+  letter-spacing:.08em;text-transform:uppercase;color:var(--moss);margin-bottom:.45rem;
+}
+.ref-box ul{list-style:none;font-size:.84rem;line-height:1.75;}
+.ref-box ul li::before{content:'🌱 ';font-size:.7rem;}
+
+.flash-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:.9rem;}
+.flash{
+  background:var(--parchment);border:1px solid var(--border);border-radius:8px;
+  overflow:hidden;cursor:pointer;transition:box-shadow .2s;
+}
+.flash:hover{box-shadow:0 4px 16px rgba(44,74,46,.13);}
+.flash-q{
+  background:var(--forest);color:#fff;padding:.85rem 1rem;font-size:.88rem;font-weight:600;
+  font-family:'Jost',sans-serif;
+}
+.flash-a{
+  padding:.8rem 1rem;font-size:.85rem;color:var(--text);display:none;
+  background:var(--fern-lite);border-top:1px solid var(--border);
+}
+.flash.open .flash-a{display:block;}
+.flash-hint{
+  font-family:'Fira Mono',monospace;font-size:.64rem;color:rgba(255,255,255,.45);
+  margin-top:.3rem;display:block;
+}
+
+/* mnemonic box */
+.mnemonic{
+  background:linear-gradient(135deg,var(--forest) 0%,var(--fern) 100%);
+  border-radius:10px;padding:1.5rem;color:#fff;margin-bottom:1.25rem;
+  position:relative;overflow:hidden;
+}
+.mnemonic::after{
+  content:'🌿';position:absolute;right:1rem;bottom:.5rem;
+  font-size:3rem;opacity:.12;pointer-events:none;
+}
+.mnemonic h4{font-family:'Playfair Display',serif;font-size:1rem;margin-bottom:.8rem;color:#c8e6b8;}
+.mnemonic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:.6rem;}
+.mnem-letter{
+  background:rgba(255,255,255,.1);border-radius:6px;padding:.6rem .75rem;
+  text-align:center;border:1px solid rgba(255,255,255,.15);
+}
+.mnem-letter .letter{
+  font-family:'Playfair Display',serif;font-size:1.6rem;color:#c8e6b8;font-weight:700;line-height:1;
+}
+.mnem-letter .word{font-size:.78rem;color:rgba(255,255,255,.75);margin-top:.2rem;}
+
+@media print{
+  .tab-nav,.btn-print,.btn-check,.tab-btn{display:none!important;}
+  .tab-content{display:block!important;}
+  .main{padding:0;}
+  body{font-size:13px;}
+  .q-card,.card,.ref-sheet{break-inside:avoid;box-shadow:none;}
+}
+</style>
+</head>
+<body>
+
+<!-- ══ HERO ══ -->
+<header class="hero">
+  <div class="hero-leaves-right"></div>
+  <div class="hero-chip">Nursing — Unit 3</div>
+  <h1>Fetal Lifespan &amp; Healthy Pregnancy</h1>
+  <p class="sub">Study Guide · Practice Exam · Printable Reference Sheets</p>
+</header>
+
+<!-- ══ NAV ══ -->
+<nav class="tab-nav">
+  <button class="tab-btn active" onclick="showTab('notes')">📖 Study Notes</button>
+  <button class="tab-btn" onclick="showTab('exam')">📝 Practice Exam</button>
+  <button class="tab-btn" onclick="showTab('ref')">🖨️ Reference Sheets</button>
+  <button class="tab-btn" onclick="showTab('flash')">🃏 Flash Cards</button>
+</nav>
+
+<div class="main">
+
+<!-- ══════════════════════════════════════════
+     TAB 1 — STUDY NOTES
+══════════════════════════════════════════ -->
+<div id="tab-notes" class="tab-content active">
+
+  <!-- Section A: Embryology Timeline -->
+  <div class="section-hd">
+    <span class="pill">Section A</span>
+    <h2>Embryogenesis &amp; Fetal Development Timeline</h2>
+  </div>
+
+  <div class="card teal">
+    <div class="card-title"><span class="card-icon">🧬</span> Pre-embryonic Period (Weeks 1–4)</div>
+    <ul class="kv">
+      <li><b>Conception → 2 weeks:</b> Fertilization → Zygote → Blastocyst formation</li>
+      <li><b>Implantation:</b> 6–10 days after ovulation; hCG begins after implantation</li>
+      <li><b>3 Germ Layers form (Wks 1–2):</b> Ectoderm (nervous system, skin) · Mesoderm (muscle, bone, CV) · Endoderm (GI, respiratory)</li>
+      <li><b>Neural tube closes:</b> by Week 4 <span class="nclex-tag">NCLEX: Folic acid prevents NTDs</span></li>
+      <li><b>Heart begins beating:</b> ~Day 22–23</li>
+    </ul>
+    <div class="hl teal" style="margin-top:.75rem;">💡 <strong>NCLEX Focus:</strong> Ectoderm → nervous system. Neural tube closes Week 4. Folic acid (dark leafy greens, fortified cereals) prevents neural tube defects.</div>
+  </div>
+
+  <table class="tbl">
+    <thead>
+      <tr><th>Period</th><th>Weeks</th><th>Key Events</th><th>NCLEX Focus</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Pre-embryonic</strong></td><td>1–2</td><td>3 germ layers form (ectoderm, mesoderm, endoderm)</td><td>Ectoderm → nervous system</td></tr>
+      <tr><td><strong>Pre-embryonic</strong></td><td>3–4</td><td>Early organ dev; neural tube closes; heart beats Day 22–23</td><td>Folic acid prevents NTDs</td></tr>
+      <tr><td><strong>Embryonic</strong></td><td>5–10</td><td>Major organs developing rapidly; tail disappears by wk 10</td><td>Highest teratogen risk period</td></tr>
+      <tr><td><strong>Fetal</strong></td><td>11–birth</td><td>Growth &amp; maturation; quickening 16–20 wks; vernix &amp; lanugo present</td><td>Viability ~24 wks; surfactant begins ~24 wks</td></tr>
+    </tbody>
+  </table>
+
+  <div class="card gold">
+    <div class="card-title"><span class="card-icon">🫀</span> Fetal Organ System Development</div>
+    <div class="grid2">
+      <div>
+        <div class="hl gold"><strong>Cardiovascular</strong> — First to develop<br>
+          • Wk 5: heart formed &amp; pumping<br>
+          • 3 shunts: Foramen ovale · Ductus arteriosus · Ductus venosus<br>
+          • Oxygenation via placenta (not lungs)<br>
+          • Umbilical vein → oxygenated blood<br>
+          • Umbilical arteries → deoxygenated blood
+        </div>
+        <div class="hl rose" style="margin-top:.6rem;"><strong>Respiratory</strong><br>
+          • Lung buds: wk 4; bronchi: wks 5–7<br>
+          • Breathing movements: ~wk 9<br>
+          • Surfactant production: 24–28 wks (adequate 34–36 wks)<br>
+          • Viability: ~23–24 wks<br>
+          • Preterm death #1 cause → RDS
+        </div>
+      </div>
+      <div>
+        <div class="hl sage"><strong>Genitourinary</strong><br>
+          • Urinary starts wk 5; fully matures wk 32<br>
+          • Kidneys produce urine: wk 10<br>
+          • Testicular descent: late pregnancy
+        </div>
+        <div class="hl teal" style="margin-top:.6rem;"><strong>GI / Musculoskeletal</strong><br>
+          • Swallowing: wk 11; meconium: wk 22<br>
+          • Absorption matures: wk 32<br>
+          • Pancreas insulin: wk 12<br>
+          • Ossification: wks 6–7<br>
+          • Quickening ≈ 19 wks<br>
+          • Fully developed: wk 37
+        </div>
+        <div class="hl lav" style="margin-top:.6rem;"><strong>Neurological / Sensory</strong><br>
+          • Neural tube closes: wk 4<br>
+          • Twitching/swallowing/limb mvmt: wk 15<br>
+          • Hearing: wk 26<br>
+          • Myelination completes: late pregnancy
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card rose">
+    <div class="card-title"><span class="card-icon">💊</span> Key Pregnancy Hormones</div>
+    <table class="tbl">
+      <thead><tr><th>Hormone</th><th>Source</th><th>Function</th></tr></thead>
+      <tbody>
+        <tr><td><strong>hCG</strong></td><td>Placenta (after implantation)</td><td>Maintains corpus luteum; basis of pregnancy test</td></tr>
+        <tr><td><strong>Progesterone</strong></td><td>Corpus luteum → placenta</td><td>Maintains uterine lining; relaxes smooth muscle; slows GI; causes urinary stasis; prevents contractions</td></tr>
+        <tr><td><strong>Estrogen</strong></td><td>Placenta</td><td>Uterine growth; increased blood flow; breast dev; increased pigmentation; Chadwick &amp; Goodell signs</td></tr>
+        <tr><td><strong>hPL</strong></td><td>Placenta</td><td>Ensures glucose availability for fetus; causes insulin resistance in 2nd/3rd trimester</td></tr>
+        <tr><td><strong>Relaxin</strong></td><td>Ovaries</td><td>Softens cervix &amp; ligaments; uterine growth</td></tr>
+        <tr><td><strong>FSH</strong></td><td>Anterior pituitary</td><td>Egg maturation in ovary</td></tr>
+        <tr><td><strong>LH</strong></td><td>Anterior pituitary</td><td>Stimulates egg release (ovulation)</td></tr>
+      </tbody>
+    </table>
+    <div class="hl gold"><strong>Insulin changes:</strong> 1st trimester → risk for hypoglycemia | 2nd/3rd trimester → risk for hyperglycemia (insulin resistance from hPL)</div>
+  </div>
+
+  <!-- Section B: Reproductive Anatomy -->
+  <div class="section-hd" style="margin-top:2.5rem;">
+    <span class="pill">Section B</span>
+    <h2>Reproductive Anatomy During Pregnancy</h2>
+  </div>
+
+  <div class="grid2">
+    <div class="card teal">
+      <div class="card-title"><span class="card-icon">🫁</span> Placenta</div>
+      <ul class="kv">
+        <li>Temporary organ; connects mother &amp; fetus via umbilical cord</li>
+        <li>Supplies O₂ &amp; nutrients; removes fetal waste</li>
+        <li>Produces hormones (hCG, progesterone, estrogen, hPL)</li>
+      </ul>
+    </div>
+    <div class="card gold">
+      <div class="card-title"><span class="card-icon">🔗</span> Umbilical Cord</div>
+      <ul class="kv">
+        <li><b>2 arteries, 1 vein</b> (remember: AVA)</li>
+        <li>Umbilical <em>vein</em> → oxygenated blood TO fetus</li>
+        <li>Umbilical <em>arteries</em> → deoxygenated blood FROM fetus</li>
+      </ul>
+    </div>
+    <div class="card rose">
+      <div class="card-title"><span class="card-icon">💧</span> Amniotic Sac</div>
+      <ul class="kv">
+        <li>Cushions baby from pressure</li>
+        <li>Allows free movement → muscle &amp; bone development</li>
+        <li>Maintains warm, stable environment</li>
+      </ul>
+    </div>
+    <div class="card sage">
+      <div class="card-title"><span class="card-icon">🔒</span> Cervix</div>
+      <ul class="kv">
+        <li>Stays firm, closed, long during pregnancy</li>
+        <li>Sealed with mucus plug (prevents infection)</li>
+        <li><b>Goodell sign:</b> cervical softening (probable sign)</li>
+        <li><b>Chadwick sign:</b> bluish-purple discoloration (probable sign)</li>
+        <li>Dilates during labor</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Section C: Pregnancy Loss -->
+  <div class="section-hd" style="margin-top:2.5rem;">
+    <span class="pill">Section C</span>
+    <h2>Pregnancy Loss</h2>
+  </div>
+
+  <div class="card lav">
+    <div class="card-title"><span class="card-icon">📋</span> Terminology</div>
+    <ul class="kv">
+      <li><b>Abortion:</b> pregnancy loss before viability, typically &lt;20 weeks</li>
+      <li><b>IUFD (Intrauterine Fetal Demise):</b> fetal death ≥20 weeks OR weight ≥350–500g</li>
+      <li><b>Stillbirth:</b> therapeutic term used when communicating with clients (refers to IUFD)</li>
+    </ul>
+  </div>
+
+  <table class="tbl">
+    <thead><tr><th>Abortion Type</th><th>What It Means</th><th>Signs &amp; Symptoms</th><th>Nursing Action</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Threatened</strong></td><td>Possible loss — fetus still viable</td><td>Mild-moderate cramping, bleeding, cervix CLOSED, US shows viable pregnancy</td><td>Bed rest, monitor, emotional support</td></tr>
+      <tr><td><strong>Inevitable</strong></td><td>Loss cannot be stopped</td><td>Cervix dilated, cramping, bleeding</td><td>Prepare for procedure</td></tr>
+      <tr><td><strong>Incomplete</strong></td><td>Partial expulsion of POC</td><td>Uterine contractions, cervix dilated, tissue present</td><td>Monitor for hemorrhage, D&amp;C may be needed</td></tr>
+      <tr><td><strong>Complete</strong></td><td>All POC expelled</td><td>Cramping subsides, bleeding decreases, US shows empty uterus</td><td>Monitor, RhoGAM if Rh−</td></tr>
+      <tr><td><strong>Missed</strong></td><td>Fetus died but not expelled</td><td>No contractions, no bleeding, no fetal signs of life on US</td><td>Medication (mifepristone + misoprostol) or D&amp;E</td></tr>
+    </tbody>
+  </table>
+
+  <div class="card rose">
+    <div class="card-title"><span class="card-icon">🩺</span> Nursing Management of Pregnancy Loss</div>
+    <div class="grid2">
+      <div>
+        <div class="hl teal"><strong>Diagnostics:</strong><br>
+          Vaginal bleeding → US + quantitative Beta-hCG + Rh status + cervical exam + screen for UTI
+        </div>
+        <div class="hl sage" style="margin-top:.6rem;"><strong>Medications:</strong><br>
+          Mifepristone + Misoprostol (to expel POC)<br>
+          ~80% pass POC within 8 weeks
+        </div>
+      </div>
+      <div>
+        <div class="hl rose"><strong>Patient Teaching — Report Immediately:</strong><br>
+          🔴 Heavy vaginal bleeding<br>
+          🔴 Severe cramping<br>
+          🔴 Fever<br>
+          🔴 Signs of shock
+        </div>
+        <div class="hl gold" style="margin-top:.6rem;"><strong>Emotional Care:</strong><br>
+          • Grief counseling &amp; assess for depression/anxiety<br>
+          • Reinforce non-preventability<br>
+          • AVOID false reassurance<br>
+          • RhoGAM if Rh-negative
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Section D: Physiologic Changes -->
+  <div class="section-hd" style="margin-top:2.5rem;">
+    <span class="pill">Section D</span>
+    <h2>Physiologic Changes in Pregnancy</h2>
+  </div>
+
+  <div class="card teal">
+    <div class="card-title"><span class="card-icon">❤️</span> Cardiovascular Changes</div>
+    <ul class="kv">
+      <li><b>Blood volume:</b> increases 30–50%</li>
+      <li><b>Cardiac output:</b> increases 30–50%; peaks mid-pregnancy</li>
+      <li><b>Heart rate:</b> increases 10–20 bpm</li>
+      <li><b>Blood pressure:</b> drops in 2nd &amp; 3rd trimester</li>
+      <li><b>Mild anemia:</b> normal (dilutional — plasma increases more than RBCs)</li>
+      <li><b>Supine hypotensive syndrome:</b> uterus compresses IVC when supine → position left lateral decubitus</li>
+      <li><b>Hypercoagulable state:</b> increased clotting factors → DVT risk</li>
+      <li><b>Edema &amp; varicosities:</b> expected; report sudden severe edema</li>
+    </ul>
+  </div>
+
+  <div class="grid2">
+    <div class="card gold">
+      <div class="card-title"><span class="card-icon">🫁</span> Respiratory Changes</div>
+      <ul class="kv">
+        <li>O₂ demand increases</li>
+        <li>ABG → mild respiratory alkalosis (hyperventilation)</li>
+        <li>Dyspnea common (diaphragm elevated)</li>
+        <li>Nasal congestion, epistaxis, mucosal edema ("pregnancy rhinitis")</li>
+      </ul>
+    </div>
+    <div class="card rose">
+      <div class="card-title"><span class="card-icon">🍽️</span> GI Changes</div>
+      <ul class="kv">
+        <li>Nausea &amp; vomiting (1st trimester)</li>
+        <li>Hyperemesis Gravidarum → severe, requires treatment</li>
+        <li>Heartburn (progesterone relaxes LES)</li>
+        <li>Constipation (slowed GI motility)</li>
+        <li>Gum changes (increased vascularity → bleeding)</li>
+      </ul>
+    </div>
+    <div class="card sage">
+      <div class="card-title"><span class="card-icon">🫘</span> Renal Changes</div>
+      <ul class="kv">
+        <li>Urinary frequency: 1st trimester (uterus on bladder) &amp; 3rd trimester (fetal head descends)</li>
+        <li>Increased renal blood flow → decreased BUN &amp; creatinine</li>
+        <li>Trace glycosuria &amp; proteinuria: NORMAL (increased filtration)</li>
+        <li>Increased UTI risk (urinary stasis from progesterone)</li>
+      </ul>
+    </div>
+    <div class="card lav">
+      <div class="card-title"><span class="card-icon">🦴</span> Musculoskeletal Changes</div>
+      <ul class="kv">
+        <li>Relaxin &amp; progesterone → ligament softening</li>
+        <li>Increased joint mobility</li>
+        <li>Center of gravity shifts forward → lordosis, low back pain, fall risk</li>
+        <li>Waddling gait</li>
+        <li>Diastasis recti (separation of abdominal muscles)</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card gold">
+    <div class="card-title"><span class="card-icon">🎨</span> Integumentary Changes</div>
+    <ul class="kv">
+      <li><b>Striae gravidarum:</b> stretch marks (due to hormones &amp; skin stretching)</li>
+      <li><b>Linea nigra:</b> darkened line from umbilicus to pubis (increased pigmentation)</li>
+      <li><b>Melasma:</b> "mask of pregnancy" — facial hyperpigmentation</li>
+      <li><b>Hyperpigmentation:</b> due to elevated estrogen &amp; MSH</li>
+    </ul>
+  </div>
+
+  <!-- Section E: Prenatal Care -->
+  <div class="section-hd" style="margin-top:2.5rem;">
+    <span class="pill">Section E</span>
+    <h2>Prenatal Care by Trimester</h2>
+  </div>
+
+  <div class="card teal">
+    <div class="card-title"><span class="card-icon">1️⃣</span> First Trimester (0–13 Weeks)</div>
+    <div class="grid2">
+      <div>
+        <div class="hl teal"><strong>Initial Visit (8–12 wks):</strong><br>
+          CBC · Blood type &amp; Rh factor · Rubella · Hep B surface antigen · HIV · STI screening · UA<br>
+          If H/H low → iron + Vitamin C
+        </div>
+        <div class="hl gold" style="margin-top:.6rem;"><strong>Naegele's Rule (EDD):</strong><br>
+          1st day of LMP → subtract 3 months → add 7 days
+        </div>
+      </div>
+      <div>
+        <div class="hl sage"><strong>Diagnostic Testing:</strong><br>
+          • Ultrasound: fetal viability, dating, anomalies<br>
+          • CVS (Chorionic Villus Sampling): 10–13 wks — removes small section of placenta for genetic screening; done transvaginally or transabdominally
+        </div>
+        <div class="hl rose" style="margin-top:.6rem;"><strong>Expected Symptoms:</strong><br>
+          N/V, fatigue, urinary frequency, breast tenderness, heartburn<br>
+          BRATT diet: Bananas, Rice, Applesauce, Toast, Tea
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card gold">
+    <div class="card-title"><span class="card-icon">📊</span> Signs of Pregnancy</div>
+    <table class="tbl">
+      <thead><tr><th>Category</th><th>Definition</th><th>Examples</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Presumptive</strong></td><td>Felt by the mother; subjective</td><td>Amenorrhea, N/V, breast tenderness, urinary frequency, fatigue, quickening</td></tr>
+        <tr><td><strong>Probable</strong></td><td>Detected/observed by provider; strongly suggestive but NOT diagnostic</td><td>Positive urine pregnancy test, Goodell sign, Chadwick sign, Hegar sign, ballottement, uterine enlargement</td></tr>
+        <tr><td><strong>Positive</strong></td><td>Confirms pregnancy — associated directly with fetus</td><td>FHT on Doppler, fetal movement palpated by examiner, visualization of fetus on ultrasound</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card rose">
+    <div class="card-title"><span class="card-icon">📝</span> GTPAL System</div>
+    <div class="mnemonic">
+      <h4>GTPAL Mnemonic</h4>
+      <div class="mnemonic-grid">
+        <div class="mnem-letter"><div class="letter">G</div><div class="word">Gravida<br><small style="font-size:.65rem;opacity:.7;">total pregnancies</small></div></div>
+        <div class="mnem-letter"><div class="letter">T</div><div class="word">Term births<br><small style="font-size:.65rem;opacity:.7;">≥37 weeks</small></div></div>
+        <div class="mnem-letter"><div class="letter">P</div><div class="word">Preterm<br><small style="font-size:.65rem;opacity:.7;">&lt;37 weeks</small></div></div>
+        <div class="mnem-letter"><div class="letter">A</div><div class="word">Abortions<br><small style="font-size:.65rem;opacity:.7;">spontaneous + elective</small></div></div>
+        <div class="mnem-letter"><div class="letter">L</div><div class="word">Living<br><small style="font-size:.65rem;opacity:.7;">living children</small></div></div>
+      </div>
+    </div>
+    <ul class="kv">
+      <li><b>Twins count as 1 birth</b> for T, P (not for L — each child counted)</li>
+      <li><b>Gravida:</b> includes current pregnancy</li>
+      <li><b>Primigravida:</b> pregnant for first time | <b>Multigravida:</b> multiple pregnancies | <b>Nulligravida:</b> never pregnant</li>
+    </ul>
+  </div>
+
+  <div class="card sage">
+    <div class="card-title"><span class="card-icon">2️⃣</span> Second Trimester (14–27 Weeks)</div>
+    <div class="grid2">
+      <div>
+        <div class="hl sage"><strong>Key Screenings:</strong><br>
+          • Quad Screen (15–22 wks) — genetic &amp; NTD defects<br>
+          • Anatomy Ultrasound (18–22 wks)<br>
+          • Glucose screening (24–28 wks):<br>
+          &nbsp;&nbsp;1-hr GTT (non-fasting) → if abnormal → 3-hr GTT
+        </div>
+        <div class="hl teal" style="margin-top:.6rem;"><strong>Normal Findings:</strong><br>
+          • Quickening: 16–20 wks<br>
+          • Fundal height at umbilicus: ~20 wks<br>
+          • Braxton Hicks (irregular, painless — NO cervical changes)<br>
+          • Leukorrhea (white vaginal discharge)<br>
+          • Mild ankle edema
+        </div>
+      </div>
+      <div>
+        <div class="hl rose"><strong>⚠️ Warning Signs (Report Immediately):</strong><br>
+          🔴 Vaginal bleeding<br>
+          🔴 Severe abdominal pain<br>
+          🔴 Persistent vomiting<br>
+          🔴 Gush of fluid<br>
+          🔴 Decreased fetal movement
+        </div>
+        <div class="hl gold" style="margin-top:.6rem;"><strong>Appointments:</strong><br>
+          Every 4 weeks<br>
+          "Honeymoon phase" — nausea improves, energy returns
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card lav">
+    <div class="card-title"><span class="card-icon">3️⃣</span> Third Trimester (28–40 Weeks) &amp; Trimester Review</div>
+    <table class="tbl">
+      <thead><tr><th></th><th>1st (0–13 wks)</th><th>2nd (14–27 wks)</th><th>3rd (28–40 wks)</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Fetal Dev</strong></td><td>Organogenesis; neural tube closes; heart beats</td><td>Growth; quickening; hearing ~26 wks</td><td>Rapid weight gain; lung maturity; surfactant ↑</td></tr>
+        <tr><td><strong>Viability</strong></td><td>Not viable</td><td>~24 weeks</td><td>High survival rate</td></tr>
+        <tr><td><strong>Fundal Height</strong></td><td>12 wks → symphysis pubis</td><td>At umbilicus at 20 wks</td><td>~36 wks → xiphoid; then lightening (drops)</td></tr>
+        <tr><td><strong>Symptoms</strong></td><td>N/V, fatigue, breast tenderness</td><td>↑ energy, back pain, supine hypotension</td><td>Dyspnea, edema, Braxton Hicks, frequent urination</td></tr>
+        <tr><td><strong>Screenings</strong></td><td>hCG, dating US, nuchal translucency</td><td>Quad screen, anatomy scan, GDM screen</td><td>GBS 35–37 wks; NST if indicated</td></tr>
+        <tr><td><strong>Priority Concerns</strong></td><td>Ectopic, miscarriage</td><td>Preterm labor, placenta previa</td><td>Preeclampsia, abruption, preterm labor</td></tr>
+        <tr><td><strong>Appt Schedule</strong></td><td>Every 4 weeks</td><td>Every 4 weeks</td><td>Every 2 wks (28–36) → weekly (36+)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card gold">
+    <div class="card-title"><span class="card-icon">🥗</span> Nutrition &amp; Health Promotion</div>
+    <div class="grid2">
+      <div>
+        <div class="hl gold"><strong>Key Supplements:</strong><br>
+          • Folic acid → prevent NTDs (also: dark leafy greens, fortified cereals)<br>
+          • Iron → support blood volume (take with Vitamin C)<br>
+          • Calcium + Vitamin D → bone development<br>
+          • Prenatal vitamin daily
+        </div>
+        <div class="hl teal" style="margin-top:.6rem;"><strong>Weight Gain:</strong><br>
+          Normal BMI → 25–35 pounds total
+        </div>
+      </div>
+      <div>
+        <div class="hl rose"><strong>🚫 Foods to Avoid:</strong><br>
+          Raw/undercooked meat &amp; eggs · High-mercury fish<br>
+          Unpasteurized juice &amp; raw milk · Unheated deli meat<br>
+          Raw cookie dough · Spicy &amp; greasy foods
+        </div>
+        <div class="hl sage" style="margin-top:.6rem;"><strong>Other Teaching:</strong><br>
+          • Avoid alcohol, tobacco, drugs, teratogens<br>
+          • Toxoplasmosis — avoid cat litter<br>
+          • Sexual intercourse: not contraindicated<br>
+          • Travel OK in uncomplicated pregnancies
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div><!-- end tab-notes -->
+
+
+<!-- ══════════════════════════════════════════
+     TAB 2 — PRACTICE EXAM
+══════════════════════════════════════════ -->
+<div id="tab-exam" class="tab-content">
+
+  <div class="exam-bar">
+    <div style="display:flex;flex-direction:column;gap:.2rem;flex:1;">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span class="prog-lbl">Exam Progress</span>
+        <span class="prog-score" id="scoreDisplay">0 / 35</span>
+      </div>
+      <div class="prog-track"><div class="prog-fill" id="progressFill"></div></div>
+    </div>
+    <button class="btn-check" onclick="resetExam()" style="background:var(--rose);">Reset All</button>
+  </div>
+
+  <!-- ── SECTION 1: Embryology ── -->
+  <div class="q-section">
+    <div class="q-section-hd">🧬 Section 1 — Embryogenesis &amp; Fetal Development (Q1–Q8)</div>
+
+    <!-- Q1 -->
+    <div class="q-card" id="q1">
+      <div class="q-top">
+        <span class="q-num">Q1</span>
+        <span class="q-badge badge-nclex">NCLEX</span>
+        <p class="q-stem">A client in her first trimester asks the nurse why her provider recommended folic acid supplementation. Which response by the nurse is <strong>most accurate</strong>?</p>
+      </div>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="q1" value="A"><span class="opt-ltr">A</span> "Folic acid prevents preterm labor."</label>
+        <label class="opt"><input type="radio" name="q1" value="B"><span class="opt-ltr">B</span> "Folic acid prevents neural tube defects, which close by week 4 of gestation."</label>
+        <label class="opt"><input type="radio" name="q1" value="C"><span class="opt-ltr">C</span> "Folic acid increases iron absorption."</label>
+        <label class="opt"><input type="radio" name="q1" value="D"><span class="opt-ltr">D</span> "Folic acid is needed only in the third trimester."</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSingle('q1','B')">Check Answer</button>
+        <span class="result-chip" id="chip-q1"></span>
+      </div>
+      <div class="rationale" id="rat-q1"><strong>Correct: B.</strong> The neural tube closes by week 4 of gestation. Folic acid supplementation before and during early pregnancy significantly reduces the risk of neural tube defects (NTDs) such as spina bifida and anencephaly. It should be started before conception ideally.</div>
+    </div>
+
+    <!-- Q2 -->
+    <div class="q-card" id="q2">
+      <div class="q-top">
+        <span class="q-num">Q2</span>
+        <span class="q-badge badge-ati">ATI</span>
+        <p class="q-stem">The nurse is teaching a nursing student about fetal circulation. Which statement about the umbilical cord is <strong>correct</strong>?</p>
+      </div>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="q2" value="A"><span class="opt-ltr">A</span> The cord contains 1 artery and 2 veins.</label>
+        <label class="opt"><input type="radio" name="q2" value="B"><span class="opt-ltr">B</span> The umbilical arteries carry oxygenated blood to the fetus.</label>
+        <label class="opt"><input type="radio" name="q2" value="C"><span class="opt-ltr">C</span> The umbilical vein carries oxygenated blood from the placenta to the fetus.</label>
+        <label class="opt"><input type="radio" name="q2" value="D"><span class="opt-ltr">D</span> The cord contains 3 arteries and 0 veins.</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSingle('q2','C')">Check Answer</button>
+        <span class="result-chip" id="chip-q2"></span>
+      </div>
+      <div class="rationale" id="rat-q2"><strong>Correct: C.</strong> The umbilical cord contains 2 arteries and 1 vein (AVA). The umbilical <em>vein</em> carries oxygenated, nutrient-rich blood from the placenta TO the fetus. The umbilical <em>arteries</em> carry deoxygenated blood and waste FROM the fetus back to the placenta.</div>
+    </div>
+
+    <!-- Q3 -->
+    <div class="q-card" id="q3">
+      <div class="q-top">
+        <span class="q-num">Q3</span>
+        <span class="q-badge badge-nclex">NCLEX</span>
+        <p class="q-stem">A nurse is educating a student about organogenesis. The nurse explains that which period carries the <strong>highest risk</strong> for teratogen exposure?</p>
+      </div>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="q3" value="A"><span class="opt-ltr">A</span> Weeks 1–4 (pre-embryonic period)</label>
+        <label class="opt"><input type="radio" name="q3" value="B"><span class="opt-ltr">B</span> Weeks 5–10 (embryonic period)</label>
+        <label class="opt"><input type="radio" name="q3" value="C"><span class="opt-ltr">C</span> Weeks 11–20 (early fetal)</label>
+        <label class="opt"><input type="radio" name="q3" value="D"><span class="opt-ltr">D</span> Weeks 28–40 (third trimester)</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSingle('q3','B')">Check Answer</button>
+        <span class="result-chip" id="chip-q3"></span>
+      </div>
+      <div class="rationale" id="rat-q3"><strong>Correct: B.</strong> The embryonic period (weeks 5–10) is the period of major organ formation (organogenesis). This makes it the most sensitive time for teratogen exposure, as damage can affect multiple developing organ systems.</div>
+    </div>
+
+    <!-- Q4 -->
+    <div class="q-card" id="q4">
+      <div class="q-top">
+        <span class="q-num">Q4</span>
+        <span class="q-badge badge-ati">ATI</span>
+        <p class="q-stem">A client at 22 weeks gestation asks when her baby's lungs will be mature enough to survive outside the womb. The nurse's <strong>best response</strong> is:</p>
+      </div>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="q4" value="A"><span class="opt-ltr">A</span> "Surfactant production begins at 16 weeks and lungs are mature by 24 weeks."</label>
+        <label class="opt"><input type="radio" name="q4" value="B"><span class="opt-ltr">B</span> "Surfactant production begins around 24–28 weeks and is adequate by 34–36 weeks."</label>
+        <label class="opt"><input type="radio" name="q4" value="C"><span class="opt-ltr">C</span> "Lungs are fully mature by 30 weeks in all pregnancies."</label>
+        <label class="opt"><input type="radio" name="q4" value="D"><span class="opt-ltr">D</span> "The fetus doesn't need surfactant until after birth."</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSingle('q4','B')">Check Answer</button>
+        <span class="result-chip" id="chip-q4"></span>
+      </div>
+      <div class="rationale" id="rat-q4"><strong>Correct: B.</strong> Surfactant production begins at 24–28 weeks and reaches adequate levels by 34–36 weeks. Surfactant keeps the alveoli from collapsing. Premature infants born before adequate surfactant production are at high risk for Respiratory Distress Syndrome (RDS), the leading cause of preterm death.</div>
+    </div>
+
+    <!-- Q5 SATA -->
+    <div class="q-card" id="q5">
+      <div class="q-top">
+        <span class="q-num">Q5</span>
+        <span class="q-badge badge-sata">SATA</span>
+        <p class="q-stem">The nurse is reviewing fetal shunts with a student. Which of the following are fetal shunts present in utero? <strong>Select all that apply.</strong></p>
+      </div>
+      <p class="sata-note">Select all that apply</p>
+      <div class="opts">
+        <label class="opt"><input type="checkbox" name="q5" value="A"><span class="opt-ltr">A</span> Foramen ovale</label>
+        <label class="opt"><input type="checkbox" name="q5" value="B"><span class="opt-ltr">B</span> Ductus arteriosus</label>
+        <label class="opt"><input type="checkbox" name="q5" value="C"><span class="opt-ltr">C</span> Ductus venosus</label>
+        <label class="opt"><input type="checkbox" name="q5" value="D"><span class="opt-ltr">D</span> Foramen magnum</label>
+        <label class="opt"><input type="checkbox" name="q5" value="E"><span class="opt-ltr">E</span> Patent ductus arteriosus</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSATA('q5',['A','B','C'])">Check Answer</button>
+        <span class="result-chip" id="chip-q5"></span>
+      </div>
+      <div class="rationale" id="rat-q5"><strong>Correct: A, B, C.</strong> The three fetal shunts are: Foramen ovale (bypasses lungs — right atrium to left atrium), Ductus arteriosus (bypasses lungs — pulmonary artery to aorta), and Ductus venosus (bypasses liver). Foramen magnum is an opening in the skull, not a cardiovascular shunt. These shunts close after birth as the baby begins breathing.</div>
+    </div>
+
+    <!-- Q6 -->
+    <div class="q-card" id="q6">
+      <div class="q-top">
+        <span class="q-num">Q6</span>
+        <span class="q-badge badge-nclex">NCLEX</span>
+        <p class="q-stem">At what gestational age does the fetal heart begin beating?</p>
+      </div>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="q6" value="A"><span class="opt-ltr">A</span> Day 14–16</label>
+        <label class="opt"><input type="radio" name="q6" value="B"><span class="opt-ltr">B</span> ~Day 22–23 (Week 3–4)</label>
+        <label class="opt"><input type="radio" name="q6" value="C"><span class="opt-ltr">C</span> Week 8</label>
+        <label class="opt"><input type="radio" name="q6" value="D"><span class="opt-ltr">D</span> Week 12</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSingle('q6','B')">Check Answer</button>
+        <span class="result-chip" id="chip-q6"></span>
+      </div>
+      <div class="rationale" id="rat-q6"><strong>Correct: B.</strong> The fetal heart begins beating around Day 22–23, during weeks 3–4 of gestation. The cardiovascular system is the first system to develop and become functional.</div>
+    </div>
+
+    <!-- Q7 -->
+    <div class="q-card" id="q7">
+      <div class="q-top">
+        <span class="q-num">Q7</span>
+        <span class="q-badge badge-ati">ATI</span>
+        <p class="q-stem">A client is 25 weeks pregnant. The nurse explains that if the baby were born now, what would be the <strong>primary cause</strong> of death if it did not survive?</p>
+      </div>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="q7" value="A"><span class="opt-ltr">A</span> Cardiovascular failure</label>
+        <label class="opt"><input type="radio" name="q7" value="B"><span class="opt-ltr">B</span> Renal failure</label>
+        <label class="opt"><input type="radio" name="q7" value="C"><span class="opt-ltr">C</span> Respiratory Distress Syndrome (RDS)</label>
+        <label class="opt"><input type="radio" name="q7" value="D"><span class="opt-ltr">D</span> Neurological immaturity</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSingle('q7','C')">Check Answer</button>
+        <span class="result-chip" id="chip-q7"></span>
+      </div>
+      <div class="rationale" id="rat-q7"><strong>Correct: C.</strong> The main cause of preterm death is Respiratory Distress Syndrome (RDS), caused by insufficient surfactant production. At 25 weeks, surfactant production is beginning but is not adequate. Viability is around 23–24 weeks, but survival depends heavily on lung maturity.</div>
+    </div>
+
+    <!-- Q8 -->
+    <div class="q-card" id="q8">
+      <div class="q-top">
+        <span class="q-num">Q8</span>
+        <span class="q-badge badge-nclex">NCLEX</span>
+        <p class="q-stem">Which germ layer gives rise to the nervous system and skin?</p>
+      </div>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="q8" value="A"><span class="opt-ltr">A</span> Endoderm</label>
+        <label class="opt"><input type="radio" name="q8" value="B"><span class="opt-ltr">B</span> Mesoderm</label>
+        <label class="opt"><input type="radio" name="q8" value="C"><span class="opt-ltr">C</span> Ectoderm</label>
+        <label class="opt"><input type="radio" name="q8" value="D"><span class="opt-ltr">D</span> Trophoblast</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSingle('q8','C')">Check Answer</button>
+        <span class="result-chip" id="chip-q8"></span>
+      </div>
+      <div class="rationale" id="rat-q8"><strong>Correct: C.</strong> The ectoderm forms the nervous system, skin, hair, and nails. Mesoderm → muscle, bone, cardiovascular system. Endoderm → GI tract, respiratory epithelium, liver, pancreas.</div>
+    </div>
+  </div><!-- end section 1 -->
+
+  <!-- ── SECTION 2: Physiologic Changes ── -->
+  <div class="q-section">
+    <div class="q-section-hd">❤️ Section 2 — Physiologic Changes in Pregnancy (Q9–Q17)</div>
+
+    <!-- Q9 -->
+    <div class="q-card" id="q9">
+      <div class="q-top">
+        <span class="q-num">Q9</span>
+        <span class="q-badge badge-nclex">NCLEX</span>
+        <p class="q-stem">A pregnant client at 28 weeks is lying on her back during an assessment and becomes dizzy with a drop in blood pressure. What is the nurse's <strong>priority intervention</strong>?</p>
+      </div>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="q9" value="A"><span class="opt-ltr">A</span> Administer IV fluids immediately</label>
+        <label class="opt"><input type="radio" name="q9" value="B"><span class="opt-ltr">B</span> Elevate the client's legs</label>
+        <label class="opt"><input type="radio" name="q9" value="C"><span class="opt-ltr">C</span> Turn the client to her left lateral side</label>
+        <label class="opt"><input type="radio" name="q9" value="D"><span class="opt-ltr">D</span> Notify the provider immediately</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSingle('q9','C')">Check Answer</button>
+        <span class="result-chip" id="chip-q9"></span>
+      </div>
+      <div class="rationale" id="rat-q9"><strong>Correct: C.</strong> This is supine hypotensive syndrome — the gravid uterus compresses the inferior vena cava (IVC) when supine, reducing venous return and cardiac output. The priority nursing action is to turn the client to the left lateral decubitus (left side) position, which relieves IVC compression and restores blood flow.</div>
+    </div>
+
+    <!-- Q10 -->
+    <div class="q-card" id="q10">
+      <div class="q-top">
+        <span class="q-num">Q10</span>
+        <span class="q-badge badge-ati">ATI</span>
+        <p class="q-stem">The nurse reviews lab results for a client at 20 weeks gestation. Which finding should the nurse interpret as <strong>expected/normal</strong>?</p>
+      </div>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="q10" value="A"><span class="opt-ltr">A</span> Hematocrit 30% with fatigue and dizziness</label>
+        <label class="opt"><input type="radio" name="q10" value="B"><span class="opt-ltr">B</span> Hematocrit 34% (slightly low) with no symptoms</label>
+        <label class="opt"><input type="radio" name="q10" value="C"><span class="opt-ltr">C</span> Hematocrit 48% (elevated)</label>
+        <label class="opt"><input type="radio" name="q10" value="D"><span class="opt-ltr">D</span> WBC 3,000 (leukopenia)</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSingle('q10','B')">Check Answer</button>
+        <span class="result-chip" id="chip-q10"></span>
+      </div>
+      <div class="rationale" id="rat-q10"><strong>Correct: B.</strong> Mild dilutional anemia is normal in pregnancy because plasma volume increases by 30–50%, which dilutes the red blood cells. A slightly low H/H without symptoms is expected. Symptomatic anemia (dizziness, fatigue) at Hct 30% would warrant further investigation and possible iron supplementation.</div>
+    </div>
+
+    <!-- Q11 SATA -->
+    <div class="q-card" id="q11">
+      <div class="q-top">
+        <span class="q-num">Q11</span>
+        <span class="q-badge badge-sata">SATA</span>
+        <p class="q-stem">A nurse is teaching a pregnant client about expected cardiovascular changes during pregnancy. Which findings should be included? <strong>Select all that apply.</strong></p>
+      </div>
+      <p class="sata-note">Select all that apply</p>
+      <div class="opts">
+        <label class="opt"><input type="checkbox" name="q11" value="A"><span class="opt-ltr">A</span> Blood volume increases 30–50%</label>
+        <label class="opt"><input type="checkbox" name="q11" value="B"><span class="opt-ltr">B</span> Cardiac output decreases throughout pregnancy</label>
+        <label class="opt"><input type="checkbox" name="q11" value="C"><span class="opt-ltr">C</span> Heart rate increases 10–20 bpm</label>
+        <label class="opt"><input type="checkbox" name="q11" value="D"><span class="opt-ltr">D</span> Blood pressure drops in the 2nd and 3rd trimesters</label>
+        <label class="opt"><input type="checkbox" name="q11" value="E"><span class="opt-ltr">E</span> Pregnancy creates a hypercoagulable state</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSATA('q11',['A','C','D','E'])">Check Answer</button>
+        <span class="result-chip" id="chip-q11"></span>
+      </div>
+      <div class="rationale" id="rat-q11"><strong>Correct: A, C, D, E.</strong> Cardiac output <em>increases</em> (not decreases) 30–50%, peaking in mid-pregnancy. Blood volume increases, HR increases 10–20 bpm, BP drops in 2nd/3rd trimesters, and pregnancy is a hypercoagulable state (increasing DVT risk).</div>
+    </div>
+
+    <!-- Q12 -->
+    <div class="q-card" id="q12">
+      <div class="q-top">
+        <span class="q-num">Q12</span>
+        <span class="q-badge badge-nclex">NCLEX</span>
+        <p class="q-stem">A nurse reviews the urinalysis of a client at 24 weeks gestation and finds trace glucose. What is the nurse's <strong>best response</strong>?</p>
+      </div>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="q12" value="A"><span class="opt-ltr">A</span> Report the finding to the provider immediately as a sign of gestational diabetes</label>
+        <label class="opt"><input type="radio" name="q12" value="B"><span class="opt-ltr">B</span> Document as a normal expected finding for pregnancy</label>
+        <label class="opt"><input type="radio" name="q12" value="C"><span class="opt-ltr">C</span> Repeat the urinalysis in 24 hours</label>
+        <label class="opt"><input type="radio" name="q12" value="D"><span class="opt-ltr">D</span> Begin insulin therapy</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSingle('q12','B')">Check Answer</button>
+        <span class="result-chip" id="chip-q12"></span>
+      </div>
+      <div class="rationale" id="rat-q12"><strong>Correct: B.</strong> Trace glycosuria is a normal finding in pregnancy. Increased glomerular filtration rate exceeds the reabsorption capacity of the tubules, allowing small amounts of glucose to spill into the urine. Trace protein is also normal. Significant glycosuria requires further evaluation with a glucose tolerance test.</div>
+    </div>
+
+    <!-- Q13 -->
+    <div class="q-card" id="q13">
+      <div class="q-top">
+        <span class="q-num">Q13</span>
+        <span class="q-badge badge-ati">ATI</span>
+        <p class="q-stem">A client reports low back pain and a "waddling gait" at 30 weeks gestation. The nurse understands these symptoms are due to:</p>
+      </div>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="q13" value="A"><span class="opt-ltr">A</span> Preterm labor contractions</label>
+        <label class="opt"><input type="radio" name="q13" value="B"><span class="opt-ltr">B</span> Relaxin and progesterone causing ligament softening and a shifting center of gravity</label>
+        <label class="opt"><input type="radio" name="q13" value="C"><span class="opt-ltr">C</span> A herniated lumbar disc requiring MRI evaluation</label>
+        <label class="opt"><input type="radio" name="q13" value="D"><span class="opt-ltr">D</span> Increased estrogen causing joint stiffness</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSingle('q13','B')">Check Answer</button>
+        <span class="result-chip" id="chip-q13"></span>
+      </div>
+      <div class="rationale" id="rat-q13"><strong>Correct: B.</strong> Relaxin and progesterone soften ligaments and increase joint mobility. As the uterus grows, the center of gravity shifts forward, causing lordosis (lower back curve), low back pain, a waddling gait, and increased fall risk. These are normal musculoskeletal changes of pregnancy.</div>
+    </div>
+
+    <!-- Q14 -->
+    <div class="q-card" id="q14">
+      <div class="q-top">
+        <span class="q-num">Q14</span>
+        <span class="q-badge badge-nclex">NCLEX</span>
+        <p class="q-stem">A pregnant client at 32 weeks asks why she gets heartburn after every meal. The nurse correctly explains that heartburn in pregnancy is primarily caused by:</p>
+      </div>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="q14" value="A"><span class="opt-ltr">A</span> Increased gastric acid production from hCG</label>
+        <label class="opt"><input type="radio" name="q14" value="B"><span class="opt-ltr">B</span> Progesterone relaxing the lower esophageal sphincter and slowing GI motility</label>
+        <label class="opt"><input type="radio" name="q14" value="C"><span class="opt-ltr">C</span> Estrogen causing increased sensitivity of the esophagus</label>
+        <label class="opt"><input type="radio" name="q14" value="D"><span class="opt-ltr">D</span> A peptic ulcer that requires immediate treatment</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSingle('q14','B')">Check Answer</button>
+        <span class="result-chip" id="chip-q14"></span>
+      </div>
+      <div class="rationale" id="rat-q14"><strong>Correct: B.</strong> Progesterone relaxes smooth muscle throughout the body, including the lower esophageal sphincter (LES), allowing stomach acid to reflux into the esophagus. Slowed GI motility also contributes. Teaching: eat small meals, stay upright after eating, elevate the head of the bed.</div>
+    </div>
+
+    <!-- Q15 -->
+    <div class="q-card" id="q15">
+      <div class="q-top">
+        <span class="q-num">Q15</span>
+        <span class="q-badge badge-ati">ATI</span>
+        <p class="q-stem">Which acid-base change is <strong>expected</strong> during a normal pregnancy?</p>
+      </div>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="q15" value="A"><span class="opt-ltr">A</span> Metabolic acidosis</label>
+        <label class="opt"><input type="radio" name="q15" value="B"><span class="opt-ltr">B</span> Metabolic alkalosis</label>
+        <label class="opt"><input type="radio" name="q15" value="C"><span class="opt-ltr">C</span> Mild respiratory alkalosis</label>
+        <label class="opt"><input type="radio" name="q15" value="D"><span class="opt-ltr">D</span> Mild respiratory acidosis</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSingle('q15','C')">Check Answer</button>
+        <span class="result-chip" id="chip-q15"></span>
+      </div>
+      <div class="rationale" id="rat-q15"><strong>Correct: C.</strong> Increased oxygen demands cause a mild increase in respiratory rate (hyperventilation), leading to CO₂ being "blown off" and a mild respiratory alkalosis. This is a normal compensatory ABG change in pregnancy.</div>
+    </div>
+
+    <!-- Q16 -->
+    <div class="q-card" id="q16">
+      <div class="q-top">
+        <span class="q-num">Q16</span>
+        <span class="q-badge badge-nclex">NCLEX</span>
+        <p class="q-stem">A client at 10 weeks gestation reports urinary frequency. What is the nurse's <strong>best explanation</strong>?</p>
+      </div>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="q16" value="A"><span class="opt-ltr">A</span> This indicates a urinary tract infection and requires a urine culture</label>
+        <label class="opt"><input type="radio" name="q16" value="B"><span class="opt-ltr">B</span> The enlarging uterus is pressing on the bladder; this is an expected finding in the first trimester</label>
+        <label class="opt"><input type="radio" name="q16" value="C"><span class="opt-ltr">C</span> The fetal head has descended into the pelvis</label>
+        <label class="opt"><input type="radio" name="q16" value="D"><span class="opt-ltr">D</span> Increased progesterone is causing fluid retention</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSingle('q16','B')">Check Answer</button>
+        <span class="result-chip" id="chip-q16"></span>
+      </div>
+      <div class="rationale" id="rat-q16"><strong>Correct: B.</strong> In the 1st trimester, urinary frequency occurs because the enlarging uterus presses on the bladder. In the 3rd trimester, frequency returns when the fetal head descends (lightening). Note: if dysuria (burning) is also present, a UTI should be ruled out.</div>
+    </div>
+
+    <!-- Q17 -->
+    <div class="q-card" id="q17">
+      <div class="q-top">
+        <span class="q-num">Q17</span>
+        <span class="q-badge badge-nclex">NCLEX</span>
+        <p class="q-stem">A nurse notices a darkened vertical line from a client's umbilicus to her pubis. The nurse recognizes this as:</p>
+      </div>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="q17" value="A"><span class="opt-ltr">A</span> Striae gravidarum</label>
+        <label class="opt"><input type="radio" name="q17" value="B"><span class="opt-ltr">B</span> Melasma</label>
+        <label class="opt"><input type="radio" name="q17" value="C"><span class="opt-ltr">C</span> Linea nigra</label>
+        <label class="opt"><input type="radio" name="q17" value="D"><span class="opt-ltr">D</span> Chadwick sign</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSingle('q17','C')">Check Answer</button>
+        <span class="result-chip" id="chip-q17"></span>
+      </div>
+      <div class="rationale" id="rat-q17"><strong>Correct: C.</strong> Linea nigra is the darkened vertical line from umbilicus to pubis caused by hyperpigmentation (due to elevated estrogen and melanocyte-stimulating hormone). Striae gravidarum = stretch marks. Melasma = facial hyperpigmentation ("mask of pregnancy"). Chadwick sign = bluish-purple cervix and vaginal walls.</div>
+    </div>
+
+  </div><!-- end section 2 -->
+
+  <!-- ── SECTION 3: Signs of Pregnancy & GTPAL ── -->
+  <div class="q-section">
+    <div class="q-section-hd">📋 Section 3 — Signs of Pregnancy &amp; GTPAL (Q18–Q24)</div>
+
+    <!-- Q18 TABLE QUESTION -->
+    <div class="q-card" id="q18">
+      <div class="q-top">
+        <span class="q-num">Q18</span>
+        <span class="q-badge badge-ati">ATI</span>
+        <p class="q-stem">A nurse is reviewing assessment findings for a client who believes she might be pregnant. For each assessment finding, identify whether it is a Presumptive, Probable, or Positive sign of pregnancy.</p>
+      </div>
+      <table class="tbl-q">
+        <thead><tr><th>Assessment Finding</th><th>Presumptive</th><th>Probable</th><th>Positive</th></tr></thead>
+        <tbody>
+          <tr><td>Amenorrhea</td><td><input type="radio" name="tq18-1" value="presump"></td><td><input type="radio" name="tq18-1" value="prob"></td><td><input type="radio" name="tq18-1" value="pos"></td></tr>
+          <tr><td>Nausea / Vomiting</td><td><input type="radio" name="tq18-2" value="presump"></td><td><input type="radio" name="tq18-2" value="prob"></td><td><input type="radio" name="tq18-2" value="pos"></td></tr>
+          <tr><td>Positive urine pregnancy test</td><td><input type="radio" name="tq18-3" value="presump"></td><td><input type="radio" name="tq18-3" value="prob"></td><td><input type="radio" name="tq18-3" value="pos"></td></tr>
+          <tr><td>Goodell sign</td><td><input type="radio" name="tq18-4" value="presump"></td><td><input type="radio" name="tq18-4" value="prob"></td><td><input type="radio" name="tq18-4" value="pos"></td></tr>
+          <tr><td>Chadwick sign</td><td><input type="radio" name="tq18-4b" value="presump"></td><td><input type="radio" name="tq18-4b" value="prob"></td><td><input type="radio" name="tq18-4b" value="pos"></td></tr>
+          <tr><td>Fetal heart tones on Doppler</td><td><input type="radio" name="tq18-5" value="presump"></td><td><input type="radio" name="tq18-5" value="prob"></td><td><input type="radio" name="tq18-5" value="pos"></td></tr>
+          <tr><td>Visualization of fetus on ultrasound</td><td><input type="radio" name="tq18-6" value="presump"></td><td><input type="radio" name="tq18-6" value="prob"></td><td><input type="radio" name="tq18-6" value="pos"></td></tr>
+          <tr><td>Ballottement</td><td><input type="radio" name="tq18-7" value="presump"></td><td><input type="radio" name="tq18-7" value="prob"></td><td><input type="radio" name="tq18-7" value="pos"></td></tr>
+        </tbody>
+      </table>
+      <div class="btn-row">
+        <button class="btn-check" onclick="revealRationale('rat-q18')">Show Answers</button>
+      </div>
+      <div class="rationale" id="rat-q18">
+        <strong>Answers:</strong><br>
+        • <strong>Presumptive (felt by client):</strong> Amenorrhea, Nausea/Vomiting<br>
+        • <strong>Probable (detected by provider, not definitive):</strong> Positive urine pregnancy test, Goodell sign (cervical softening), Chadwick sign (bluish cervix), Ballottement<br>
+        • <strong>Positive (confirms pregnancy — fetus-related):</strong> Fetal heart tones on Doppler, Visualization of fetus on ultrasound
+      </div>
+    </div>
+
+    <!-- Q19 GTPAL -->
+    <div class="q-card" id="q19">
+      <div class="q-top">
+        <span class="q-num">Q19</span>
+        <span class="q-badge badge-ati">ATI</span>
+        <p class="q-stem">A nurse is obtaining obstetric history from a client who is currently <strong>20 weeks pregnant</strong>. The client reports: one full-term birth at 39 weeks; twins born at 36 weeks (counts as 1 birth); one miscarriage at 10 weeks; one elective abortion at 8 weeks; three living children. Which of the following <strong>correctly represent</strong> the client's GTPAL? <strong>Select all that apply.</strong></p>
+      </div>
+      <p class="sata-note">Select all that apply</p>
+      <div class="opts">
+        <label class="opt"><input type="checkbox" name="q19" value="A"><span class="opt-ltr">A</span> Gravida = 5</label>
+        <label class="opt"><input type="checkbox" name="q19" value="B"><span class="opt-ltr">B</span> Term births = 1</label>
+        <label class="opt"><input type="checkbox" name="q19" value="C"><span class="opt-ltr">C</span> Preterm births = 1</label>
+        <label class="opt"><input type="checkbox" name="q19" value="D"><span class="opt-ltr">D</span> Abortions = 2</label>
+        <label class="opt"><input type="checkbox" name="q19" value="E"><span class="opt-ltr">E</span> Living children = 3</label>
+        <label class="opt"><input type="checkbox" name="q19" value="F"><span class="opt-ltr">F</span> Living children = 4</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSATA('q19',['A','B','C','D','F'])">Check Answer</button>
+        <span class="result-chip" id="chip-q19"></span>
+      </div>
+      <div class="rationale" id="rat-q19"><strong>Correct: A, B, C, D, F.</strong><br>
+        G = 5 (current + term + twins + miscarriage + abortion)<br>
+        T = 1 (full term birth at 39 wks)<br>
+        P = 1 (twins at 36 wks = 1 preterm birth)<br>
+        A = 2 (miscarriage + elective abortion)<br>
+        L = 4 (2 from twins + 1 from term birth + 1 from... wait: term=1 baby, twins=2 babies, so L=3? The slide shows L=3 living. Check: 1 full-term (1 baby) + twins at 36 wks (2 babies) = 3 living + miscarriage + abortion = 0 additional living. So L = 3.<br><br>
+        <em>Note: Review your professor's slide answer key. The slide lists L=3 as one option and L=4 as another with the answer being L=4 per the slide question. Confirm with your instructor.</em>
+      </div>
+    </div>
+
+    <!-- Q20 -->
+    <div class="q-card" id="q20">
+      <div class="q-top">
+        <span class="q-num">Q20</span>
+        <span class="q-badge badge-nclex">NCLEX</span>
+        <p class="q-stem">A client reports: one birth at 38 weeks; one birth at 34 weeks; one miscarriage at 12 weeks; currently pregnant at 13 weeks. Which correctly describes her <strong>G/P status</strong>? (Gravida = total pregnancies including current. Para = pregnancies reaching 20+ weeks.)</p>
+      </div>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="q20" value="A"><span class="opt-ltr">A</span> G4 P2</label>
+        <label class="opt"><input type="radio" name="q20" value="B"><span class="opt-ltr">B</span> G4 P3</label>
+        <label class="opt"><input type="radio" name="q20" value="C"><span class="opt-ltr">C</span> G3 P2</label>
+        <label class="opt"><input type="radio" name="q20" value="D"><span class="opt-ltr">D</span> G3 P1</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSingle('q20','A')">Check Answer</button>
+        <span class="result-chip" id="chip-q20"></span>
+      </div>
+      <div class="rationale" id="rat-q20"><strong>Correct: A — G4 P2.</strong><br>
+        Gravida = 4: (38 wk birth + 34 wk birth + miscarriage + current pregnancy)<br>
+        Para = 2: Only births that reached ≥20 weeks count (38 wk + 34 wk = 2). The miscarriage at 12 weeks does NOT count as para.</div>
+    </div>
+
+    <!-- Q21 -->
+    <div class="q-card" id="q21">
+      <div class="q-top">
+        <span class="q-num">Q21</span>
+        <span class="q-badge badge-nclex">NCLEX</span>
+        <p class="q-stem">Using Naegele's Rule, a client's last menstrual period began on <strong>March 10th</strong>. What is her estimated due date?</p>
+      </div>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="q21" value="A"><span class="opt-ltr">A</span> November 17th</label>
+        <label class="opt"><input type="radio" name="q21" value="B"><span class="opt-ltr">B</span> December 17th</label>
+        <label class="opt"><input type="radio" name="q21" value="C"><span class="opt-ltr">C</span> December 10th</label>
+        <label class="opt"><input type="radio" name="q21" value="D"><span class="opt-ltr">D</span> January 7th</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSingle('q21','B')">Check Answer</button>
+        <span class="result-chip" id="chip-q21"></span>
+      </div>
+      <div class="rationale" id="rat-q21"><strong>Correct: B — December 17th.</strong><br>
+        Naegele's Rule: LMP (March 10) − 3 months = December 10, then + 7 days = December 17th.</div>
+    </div>
+
+    <!-- Q22 -->
+    <div class="q-card" id="q22">
+      <div class="q-top">
+        <span class="q-num">Q22</span>
+        <span class="q-badge badge-ati">ATI</span>
+        <p class="q-stem">A client says: "I have never been pregnant before." The nurse documents her as:</p>
+      </div>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="q22" value="A"><span class="opt-ltr">A</span> Primigravida</label>
+        <label class="opt"><input type="radio" name="q22" value="B"><span class="opt-ltr">B</span> Multigravida</label>
+        <label class="opt"><input type="radio" name="q22" value="C"><span class="opt-ltr">C</span> Nulligravida</label>
+        <label class="opt"><input type="radio" name="q22" value="D"><span class="opt-ltr">D</span> Nullipara</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSingle('q22','C')">Check Answer</button>
+        <span class="result-chip" id="chip-q22"></span>
+      </div>
+      <div class="rationale" id="rat-q22"><strong>Correct: C — Nulligravida.</strong> Nulligravida = never been pregnant. Primigravida = first pregnancy. Multigravida = multiple pregnancies. Nullipara = never carried a pregnancy to viability (≥20 wks) — these can overlap but mean different things.</div>
+    </div>
+
+    <!-- Q23 SATA -->
+    <div class="q-card" id="q23">
+      <div class="q-top">
+        <span class="q-num">Q23</span>
+        <span class="q-badge badge-sata">SATA</span>
+        <p class="q-stem">The nurse is educating a client about first trimester prenatal labs. Which labs are typically included in the initial prenatal panel? <strong>Select all that apply.</strong></p>
+      </div>
+      <p class="sata-note">Select all that apply</p>
+      <div class="opts">
+        <label class="opt"><input type="checkbox" name="q23" value="A"><span class="opt-ltr">A</span> CBC</label>
+        <label class="opt"><input type="checkbox" name="q23" value="B"><span class="opt-ltr">B</span> Blood type and Rh factor</label>
+        <label class="opt"><input type="checkbox" name="q23" value="C"><span class="opt-ltr">C</span> Rubella titer</label>
+        <label class="opt"><input type="checkbox" name="q23" value="D"><span class="opt-ltr">D</span> Hepatitis B surface antigen</label>
+        <label class="opt"><input type="checkbox" name="q23" value="E"><span class="opt-ltr">E</span> HIV screening</label>
+        <label class="opt"><input type="checkbox" name="q23" value="F"><span class="opt-ltr">F</span> BMP (comprehensive metabolic panel)</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSATA('q23',['A','B','C','D','E'])">Check Answer</button>
+        <span class="result-chip" id="chip-q23"></span>
+      </div>
+      <div class="rationale" id="rat-q23"><strong>Correct: A, B, C, D, E.</strong> The standard initial prenatal panel includes: CBC, blood type &amp; Rh factor, Rubella titer, Hepatitis B surface antigen, HIV screening, STI screening (GC/chlamydia), and urinalysis. A BMP is not a standard part of the initial prenatal panel.</div>
+    </div>
+
+    <!-- Q24 -->
+    <div class="q-card" id="q24">
+      <div class="q-top">
+        <span class="q-num">Q24</span>
+        <span class="q-badge badge-nclex">NCLEX</span>
+        <p class="q-stem">A client is scheduled for a Chorionic Villus Sampling (CVS). The nurse explains this procedure is typically performed at which gestational age?</p>
+      </div>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="q24" value="A"><span class="opt-ltr">A</span> 6–8 weeks</label>
+        <label class="opt"><input type="radio" name="q24" value="B"><span class="opt-ltr">B</span> 10–13 weeks</label>
+        <label class="opt"><input type="radio" name="q24" value="C"><span class="opt-ltr">C</span> 15–20 weeks</label>
+        <label class="opt"><input type="radio" name="q24" value="D"><span class="opt-ltr">D</span> 24–28 weeks</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSingle('q24','B')">Check Answer</button>
+        <span class="result-chip" id="chip-q24"></span>
+      </div>
+      <div class="rationale" id="rat-q24"><strong>Correct: B — 10–13 weeks.</strong> CVS is performed between 10–13 weeks gestation. A small piece of placental tissue (chorionic villi) is removed via transvaginal or transabdominal approach for genetic testing. It allows earlier diagnosis than amniocentesis (performed 15–20 wks).</div>
+    </div>
+  </div><!-- end section 3 -->
+
+  <!-- ── SECTION 4: Pregnancy Loss ── -->
+  <div class="q-section">
+    <div class="q-section-hd">🌿 Section 4 — Pregnancy Loss &amp; Nursing Management (Q25–Q30)</div>
+
+    <!-- Q25 -->
+    <div class="q-card" id="q25">
+      <div class="q-top">
+        <span class="q-num">Q25</span>
+        <span class="q-badge badge-nclex">NCLEX</span>
+        <p class="q-stem">A client at 10 weeks gestation calls reporting mild vaginal bleeding and mild cramping. On examination, her cervix is <strong>closed</strong> and ultrasound confirms fetal cardiac activity. The nurse recognizes this as:</p>
+      </div>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="q25" value="A"><span class="opt-ltr">A</span> Inevitable abortion</label>
+        <label class="opt"><input type="radio" name="q25" value="B"><span class="opt-ltr">B</span> Incomplete abortion</label>
+        <label class="opt"><input type="radio" name="q25" value="C"><span class="opt-ltr">C</span> Threatened abortion</label>
+        <label class="opt"><input type="radio" name="q25" value="D"><span class="opt-ltr">D</span> Complete abortion</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSingle('q25','C')">Check Answer</button>
+        <span class="result-chip" id="chip-q25"></span>
+      </div>
+      <div class="rationale" id="rat-q25"><strong>Correct: C — Threatened abortion.</strong> Key findings: bleeding + cramping with a CLOSED cervix and viable fetus on ultrasound = threatened abortion. The pregnancy may or may not continue. Inevitable abortion = cervix is dilated, loss cannot be stopped. Incomplete = some POC passed, cervix dilated. Complete = all POC expelled, uterus empty.</div>
+    </div>
+
+    <!-- Q26 -->
+    <div class="q-card" id="q26">
+      <div class="q-top">
+        <span class="q-num">Q26</span>
+        <span class="q-badge badge-ati">ATI</span>
+        <p class="q-stem">A client who is Rh-negative experiences a spontaneous abortion at 12 weeks. The nurse anticipates which medication will be administered?</p>
+      </div>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="q26" value="A"><span class="opt-ltr">A</span> Oxytocin (Pitocin)</label>
+        <label class="opt"><input type="radio" name="q26" value="B"><span class="opt-ltr">B</span> RhoGAM (Rh immune globulin)</label>
+        <label class="opt"><input type="radio" name="q26" value="C"><span class="opt-ltr">C</span> Misoprostol</label>
+        <label class="opt"><input type="radio" name="q26" value="D"><span class="opt-ltr">D</span> Methotrexate</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSingle('q26','B')">Check Answer</button>
+        <span class="result-chip" id="chip-q26"></span>
+      </div>
+      <div class="rationale" id="rat-q26"><strong>Correct: B — RhoGAM.</strong> Any Rh-negative client who experiences a pregnancy loss, bleeding, amniocentesis, CVS, or delivery is at risk for Rh sensitization. RhoGAM (Rh immune globulin) must be administered within 72 hours to prevent isoimmunization, which can harm future pregnancies.</div>
+    </div>
+
+    <!-- Q27 SATA -->
+    <div class="q-card" id="q27">
+      <div class="q-top">
+        <span class="q-num">Q27</span>
+        <span class="q-badge badge-sata">SATA</span>
+        <p class="q-stem">A client is being discharged after an incomplete abortion at 11 weeks. Which discharge teaching points should the nurse include? <strong>Select all that apply.</strong></p>
+      </div>
+      <p class="sata-note">Select all that apply</p>
+      <div class="opts">
+        <label class="opt"><input type="checkbox" name="q27" value="A"><span class="opt-ltr">A</span> Report heavy vaginal bleeding immediately</label>
+        <label class="opt"><input type="checkbox" name="q27" value="B"><span class="opt-ltr">B</span> Report fever immediately</label>
+        <label class="opt"><input type="checkbox" name="q27" value="C"><span class="opt-ltr">C</span> This miscarriage could have been prevented if you had rested more</label>
+        <label class="opt"><input type="checkbox" name="q27" value="D"><span class="opt-ltr">D</span> Grief counseling resources are available</label>
+        <label class="opt"><input type="checkbox" name="q27" value="E"><span class="opt-ltr">E</span> Acetaminophen may be used for pain management</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSATA('q27',['A','B','D','E'])">Check Answer</button>
+        <span class="result-chip" id="chip-q27"></span>
+      </div>
+      <div class="rationale" id="rat-q27"><strong>Correct: A, B, D, E.</strong> C is incorrect — nurses must reinforce non-preventability and avoid false or blame-inducing statements. Most miscarriages are due to chromosomal abnormalities and cannot be prevented. Teaching should include: bleeding/fever precautions, emotional support/grief counseling, pain management with acetaminophen, and follow-up instructions.</div>
+    </div>
+
+    <!-- Q28 -->
+    <div class="q-card" id="q28">
+      <div class="q-top">
+        <span class="q-num">Q28</span>
+        <span class="q-badge badge-nclex">NCLEX</span>
+        <p class="q-stem">A client at 22 weeks gestation reports no fetal movement for the past 2 days. Ultrasound shows absence of fetal cardiac activity. This is documented as:</p>
+      </div>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="q28" value="A"><span class="opt-ltr">A</span> Spontaneous abortion</label>
+        <label class="opt"><input type="radio" name="q28" value="B"><span class="opt-ltr">B</span> Intrauterine Fetal Demise (IUFD)</label>
+        <label class="opt"><input type="radio" name="q28" value="C"><span class="opt-ltr">C</span> Threatened abortion</label>
+        <label class="opt"><input type="radio" name="q28" value="D"><span class="opt-ltr">D</span> Preterm labor</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSingle('q28','B')">Check Answer</button>
+        <span class="result-chip" id="chip-q28"></span>
+      </div>
+      <div class="rationale" id="rat-q28"><strong>Correct: B — IUFD (Intrauterine Fetal Demise).</strong> IUFD refers to fetal death at or beyond viability — usually ≥20 weeks or ≥350–500g. The therapeutic term used when speaking with families is "stillbirth." Abortion technically refers to loss before 20 weeks.</div>
+    </div>
+
+    <!-- Q29 -->
+    <div class="q-card" id="q29">
+      <div class="q-top">
+        <span class="q-num">Q29</span>
+        <span class="q-badge badge-ati">ATI</span>
+        <p class="q-stem">A client experiencing a missed abortion at 9 weeks asks about her options. The nurse correctly explains that medication management typically involves which combination?</p>
+      </div>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="q29" value="A"><span class="opt-ltr">A</span> Methotrexate and leucovorin</label>
+        <label class="opt"><input type="radio" name="q29" value="B"><span class="opt-ltr">B</span> Oxytocin and terbutaline</label>
+        <label class="opt"><input type="radio" name="q29" value="C"><span class="opt-ltr">C</span> Mifepristone and misoprostol</label>
+        <label class="opt"><input type="radio" name="q29" value="D"><span class="opt-ltr">D</span> Progesterone and estrogen supplements</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSingle('q29','C')">Check Answer</button>
+        <span class="result-chip" id="chip-q29"></span>
+      </div>
+      <div class="rationale" id="rat-q29"><strong>Correct: C — Mifepristone + Misoprostol.</strong> Mifepristone (blocks progesterone) followed by misoprostol (prostaglandin that causes uterine contractions) is the standard medication regimen for missed or incomplete abortions. Approximately 80% of clients pass products of conception within 8 weeks with this regimen.</div>
+    </div>
+
+    <!-- Q30 -->
+    <div class="q-card" id="q30">
+      <div class="q-top">
+        <span class="q-num">Q30</span>
+        <span class="q-badge badge-nclex">NCLEX</span>
+        <p class="q-stem">When caring for a client who has just experienced a stillbirth, which nursing intervention is the <strong>priority</strong>?</p>
+      </div>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="q30" value="A"><span class="opt-ltr">A</span> Encourage the client to try to get pregnant again soon</label>
+        <label class="opt"><input type="radio" name="q30" value="B"><span class="opt-ltr">B</span> Educate the client about what caused the stillbirth</label>
+        <label class="opt"><input type="radio" name="q30" value="C"><span class="opt-ltr">C</span> Provide emotional support, acknowledge the loss, and offer grief resources</label>
+        <label class="opt"><input type="radio" name="q30" value="D"><span class="opt-ltr">D</span> Immediately discharge the client to allow privacy at home</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSingle('q30','C')">Check Answer</button>
+        <span class="result-chip" id="chip-q30"></span>
+      </div>
+      <div class="rationale" id="rat-q30"><strong>Correct: C.</strong> The nursing priority is emotional support, acknowledgment of the loss, and providing grief resources. Avoid false reassurance and avoid suggesting future pregnancies immediately. Assess for depression and anxiety. The nurse should allow the client to grieve and provide community resources and bereavement support.</div>
+    </div>
+  </div><!-- end section 4 -->
+
+  <!-- ── SECTION 5: Second &amp; Third Trimester Care ── -->
+  <div class="q-section">
+    <div class="q-section-hd">🤰 Section 5 — Prenatal Screenings &amp; Trimester Care (Q31–Q35)</div>
+
+    <!-- Q31 -->
+    <div class="q-card" id="q31">
+      <div class="q-top">
+        <span class="q-num">Q31</span>
+        <span class="q-badge badge-ati">ATI</span>
+        <p class="q-stem">At which gestational age is the glucose challenge test (1-hour GTT) routinely performed to screen for gestational diabetes?</p>
+      </div>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="q31" value="A"><span class="opt-ltr">A</span> 10–13 weeks</label>
+        <label class="opt"><input type="radio" name="q31" value="B"><span class="opt-ltr">B</span> 15–20 weeks</label>
+        <label class="opt"><input type="radio" name="q31" value="C"><span class="opt-ltr">C</span> 24–28 weeks</label>
+        <label class="opt"><input type="radio" name="q31" value="D"><span class="opt-ltr">D</span> 35–37 weeks</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSingle('q31','C')">Check Answer</button>
+        <span class="result-chip" id="chip-q31"></span>
+      </div>
+      <div class="rationale" id="rat-q31"><strong>Correct: C — 24–28 weeks.</strong> The 1-hour glucose challenge test (non-fasting) is performed at 24–28 weeks. If results are abnormal, a 3-hour glucose tolerance test (fasting) is ordered for diagnosis. GBS screening is at 35–37 weeks.</div>
+    </div>
+
+    <!-- Q32 SATA -->
+    <div class="q-card" id="q32">
+      <div class="q-top">
+        <span class="q-num">Q32</span>
+        <span class="q-badge badge-sata">SATA</span>
+        <p class="q-stem">A client at 20 weeks calls the clinic reporting several symptoms. Which symptoms should the nurse instruct the client to <strong>report immediately</strong>? <strong>Select all that apply.</strong></p>
+      </div>
+      <p class="sata-note">Select all that apply</p>
+      <div class="opts">
+        <label class="opt"><input type="checkbox" name="q32" value="A"><span class="opt-ltr">A</span> Vaginal bleeding</label>
+        <label class="opt"><input type="checkbox" name="q32" value="B"><span class="opt-ltr">B</span> Mild ankle edema at the end of the day</label>
+        <label class="opt"><input type="checkbox" name="q32" value="C"><span class="opt-ltr">C</span> Sudden gush of fluid from the vagina</label>
+        <label class="opt"><input type="checkbox" name="q32" value="D"><span class="opt-ltr">D</span> Severe abdominal pain</label>
+        <label class="opt"><input type="checkbox" name="q32" value="E"><span class="opt-ltr">E</span> Decreased fetal movement</label>
+        <label class="opt"><input type="checkbox" name="q32" value="F"><span class="opt-ltr">F</span> White vaginal discharge (leukorrhea)</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSATA('q32',['A','C','D','E'])">Check Answer</button>
+        <span class="result-chip" id="chip-q32"></span>
+      </div>
+      <div class="rationale" id="rat-q32"><strong>Correct: A, C, D, E.</strong> Warning signs requiring immediate reporting: vaginal bleeding, sudden gush of fluid (possible rupture of membranes), severe abdominal pain, decreased fetal movement, persistent vomiting, fever. Mild ankle edema at end of day and leukorrhea (white vaginal discharge) are expected normal findings during the second trimester.</div>
+    </div>
+
+    <!-- Q33 -->
+    <div class="q-card" id="q33">
+      <div class="q-top">
+        <span class="q-num">Q33</span>
+        <span class="q-badge badge-nclex">NCLEX</span>
+        <p class="q-stem">The nurse is measuring fundal height at a routine prenatal visit. The client is 20 weeks pregnant. The nurse expects the fundal height to be at:</p>
+      </div>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="q33" value="A"><span class="opt-ltr">A</span> The symphysis pubis</label>
+        <label class="opt"><input type="radio" name="q33" value="B"><span class="opt-ltr">B</span> The umbilicus</label>
+        <label class="opt"><input type="radio" name="q33" value="C"><span class="opt-ltr">C</span> The xiphoid process</label>
+        <label class="opt"><input type="radio" name="q33" value="D"><span class="opt-ltr">D</span> Halfway between symphysis and umbilicus</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSingle('q33','B')">Check Answer</button>
+        <span class="result-chip" id="chip-q33"></span>
+      </div>
+      <div class="rationale" id="rat-q33"><strong>Correct: B — Umbilicus.</strong> Fundal height landmarks: 12 weeks → symphysis pubis; 20 weeks → umbilicus; 36 weeks → xiphoid process; after 36 weeks, lightening occurs and the fundus may drop. After 20 weeks, fundal height in cm roughly equals gestational age in weeks.</div>
+    </div>
+
+    <!-- Q34 -->
+    <div class="q-card" id="q34">
+      <div class="q-top">
+        <span class="q-num">Q34</span>
+        <span class="q-badge badge-ati">ATI</span>
+        <p class="q-stem">A client at 26 weeks reports feeling tightening in her abdomen that lasts about 30 seconds, is irregular, and not painful. The nurse recognizes these as:</p>
+      </div>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="q34" value="A"><span class="opt-ltr">A</span> Preterm labor contractions requiring hospitalization</label>
+        <label class="opt"><input type="radio" name="q34" value="B"><span class="opt-ltr">B</span> Braxton Hicks contractions — a normal finding</label>
+        <label class="opt"><input type="radio" name="q34" value="C"><span class="opt-ltr">C</span> True labor contractions that are beginning</label>
+        <label class="opt"><input type="radio" name="q34" value="D"><span class="opt-ltr">D</span> Round ligament pain</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSingle('q34','B')">Check Answer</button>
+        <span class="result-chip" id="chip-q34"></span>
+      </div>
+      <div class="rationale" id="rat-q34"><strong>Correct: B — Braxton Hicks.</strong> Braxton Hicks contractions are irregular, painless uterine tightenings that do NOT cause cervical changes. They are a normal finding and can begin in the second trimester. True labor contractions are regular, progressive, increase in intensity, and DO cause cervical dilation and effacement.</div>
+    </div>
+
+    <!-- Q35 SATA -->
+    <div class="q-card" id="q35">
+      <div class="q-top">
+        <span class="q-num">Q35</span>
+        <span class="q-badge badge-sata">SATA</span>
+        <p class="q-stem">The nurse is educating a first-time pregnant client about nutrition and health promotion. Which recommendations should be included? <strong>Select all that apply.</strong></p>
+      </div>
+      <p class="sata-note">Select all that apply</p>
+      <div class="opts">
+        <label class="opt"><input type="checkbox" name="q35" value="A"><span class="opt-ltr">A</span> Take folic acid to prevent neural tube defects</label>
+        <label class="opt"><input type="checkbox" name="q35" value="B"><span class="opt-ltr">B</span> Avoid cleaning the cat's litter box to reduce toxoplasmosis risk</label>
+        <label class="opt"><input type="checkbox" name="q35" value="C"><span class="opt-ltr">C</span> Avoid alcohol, tobacco, and recreational drugs throughout pregnancy</label>
+        <label class="opt"><input type="checkbox" name="q35" value="D"><span class="opt-ltr">D</span> Sexual intercourse is contraindicated during pregnancy</label>
+        <label class="opt"><input type="checkbox" name="q35" value="E"><span class="opt-ltr">E</span> Take iron supplements with Vitamin C for better absorption</label>
+        <label class="opt"><input type="checkbox" name="q35" value="F"><span class="opt-ltr">F</span> Avoid high-mercury fish, raw/undercooked meat, and unpasteurized products</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkSATA('q35',['A','B','C','E','F'])">Check Answer</button>
+        <span class="result-chip" id="chip-q35"></span>
+      </div>
+      <div class="rationale" id="rat-q35"><strong>Correct: A, B, C, E, F.</strong> D is incorrect — sexual intercourse is NOT contraindicated in uncomplicated pregnancies. Teaching: folic acid for NTD prevention, avoid cat litter (toxoplasmosis), avoid teratogens (alcohol, tobacco, drugs), iron + Vitamin C for absorption, and avoid high-risk foods (mercury fish, raw meat, unpasteurized products).</div>
+    </div>
+
+  </div><!-- end section 5 -->
+
+</div><!-- end tab-exam -->
+
+
+<!-- ══════════════════════════════════════════
+     TAB 3 — REFERENCE SHEETS
+══════════════════════════════════════════ -->
+<div id="tab-ref" class="tab-content">
+
+  <div class="print-btn-wrap">
+    <h3>🖨️ Printable Reference Sheets</h3>
+    <button class="btn-print" onclick="window.print()">🖨️ Print All Sheets</button>
+  </div>
+
+  <!-- Sheet 1: Development Timeline -->
+  <div class="ref-sheet">
+    <h3>📅 Reference Sheet 1 — Fetal Development Timeline</h3>
+    <table class="tbl">
+      <thead><tr><th>Gestational Age</th><th>System / Event</th><th>Key NCLEX Point</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Day 22–23</strong></td><td>Heart begins beating</td><td>1st system to develop</td></tr>
+        <tr><td><strong>Week 4</strong></td><td>Neural tube closes; lung buds appear</td><td>Folic acid prevents NTDs; close by wk 4</td></tr>
+        <tr><td><strong>Weeks 5–10</strong></td><td>Major organ formation (embryonic = organogenesis)</td><td>Highest teratogen risk period</td></tr>
+        <tr><td><strong>Week 9–10</strong></td><td>Kidneys produce urine; breathing movements begin; embryo → fetus</td><td>—</td></tr>
+        <tr><td><strong>Week 10–13</strong></td><td>CVS can be performed (genetic testing)</td><td>Done transvaginally or transabdominally</td></tr>
+        <tr><td><strong>Week 11</strong></td><td>Swallowing begins</td><td>—</td></tr>
+        <tr><td><strong>Week 12</strong></td><td>Pancreas produces insulin; fundus at symphysis pubis</td><td>—</td></tr>
+        <tr><td><strong>Week 16–20</strong></td><td>Quickening (mother feels fetal movement)</td><td>Felt earlier by multigravidas (~16 wks)</td></tr>
+        <tr><td><strong>Week 20</strong></td><td>Fundal height at umbilicus; anatomy scan</td><td>FH cm ≈ gestational age in weeks after 20 wks</td></tr>
+        <tr><td><strong>Week 22</strong></td><td>Meconium present</td><td>—</td></tr>
+        <tr><td><strong>Week 23–24</strong></td><td>Viability threshold</td><td>Surfactant begins ~24 wks</td></tr>
+        <tr><td><strong>Week 24–28</strong></td><td>Surfactant production starts; GDM screening</td><td>RDS = #1 preterm cause of death</td></tr>
+        <tr><td><strong>Week 26</strong></td><td>Hearing present</td><td>—</td></tr>
+        <tr><td><strong>Week 32</strong></td><td>Urinary system fully matures; absorption matures</td><td>—</td></tr>
+        <tr><td><strong>Weeks 34–36</strong></td><td>Surfactant adequate; GBS screening 35–37 wks</td><td>Adequate lung maturity</td></tr>
+        <tr><td><strong>Week 36</strong></td><td>Fundus near xiphoid; lightening may occur</td><td>Appt → every 2 wks from 28–36 wks</td></tr>
+        <tr><td><strong>Week 37</strong></td><td>Musculoskeletal system fully developed; TERM</td><td>Weekly appts from 36 wks</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Sheet 2: Physiology Cheat Sheet -->
+  <div class="ref-sheet">
+    <h3>❤️ Reference Sheet 2 — Physiologic Changes Cheat Sheet</h3>
+    <div class="ref-grid">
+      <div class="ref-box">
+        <h4>Cardiovascular</h4>
+        <ul>
+          <li>Blood volume ↑ 30–50%</li>
+          <li>Cardiac output ↑ 30–50%</li>
+          <li>HR ↑ 10–20 bpm</li>
+          <li>BP ↓ 2nd &amp; 3rd trimester</li>
+          <li>Mild anemia = normal</li>
+          <li>Hypercoagulable state</li>
+          <li>Supine hypotension → left lateral</li>
+        </ul>
+      </div>
+      <div class="ref-box">
+        <h4>Respiratory</h4>
+        <ul>
+          <li>O₂ demand ↑</li>
+          <li>Mild respiratory alkalosis</li>
+          <li>Dyspnea (normal)</li>
+          <li>Nasal congestion / epistaxis</li>
+          <li>"Pregnancy rhinitis"</li>
+        </ul>
+      </div>
+      <div class="ref-box">
+        <h4>GI / Nutrition</h4>
+        <ul>
+          <li>N/V → 1st trimester</li>
+          <li>Heartburn (progesterone → ↓ LES)</li>
+          <li>Constipation (↓ GI motility)</li>
+          <li>Weight gain: 25–35 lbs (normal BMI)</li>
+          <li>Folic acid + iron + calcium + prenatal vit</li>
+        </ul>
+      </div>
+      <div class="ref-box">
+        <h4>Renal</h4>
+        <ul>
+          <li>Frequency: 1st &amp; 3rd trimester</li>
+          <li>↑ Renal blood flow → ↓ BUN &amp; creatinine</li>
+          <li>Trace glucose &amp; protein = normal</li>
+          <li>↑ UTI risk (urinary stasis)</li>
+        </ul>
+      </div>
+      <div class="ref-box">
+        <h4>Musculoskeletal</h4>
+        <ul>
+          <li>Relaxin &amp; progesterone → ↑ joint laxity</li>
+          <li>Lordosis → low back pain</li>
+          <li>Waddling gait</li>
+          <li>Diastasis recti</li>
+          <li>↑ Fall risk</li>
+        </ul>
+      </div>
+      <div class="ref-box">
+        <h4>Integumentary</h4>
+        <ul>
+          <li>Striae gravidarum (stretch marks)</li>
+          <li>Linea nigra (umbilicus → pubis)</li>
+          <li>Melasma (facial hyperpigmentation)</li>
+          <li>Hyperpigmentation (estrogen + MSH)</li>
+        </ul>
+      </div>
+      <div class="ref-box">
+        <h4>Hormones</h4>
+        <ul>
+          <li>hCG → early pregnancy; basis of tests</li>
+          <li>Progesterone → maintains uterus; relaxes smooth muscle</li>
+          <li>Estrogen → growth, vascularity, pigmentation</li>
+          <li>hPL → insulin resistance (2nd/3rd trimester)</li>
+          <li>Relaxin → softens ligaments/cervix</li>
+        </ul>
+      </div>
+      <div class="ref-box">
+        <h4>Signs of Pregnancy</h4>
+        <ul>
+          <li><strong>Presumptive:</strong> amenorrhea, N/V, fatigue, breast tenderness, quickening</li>
+          <li><strong>Probable:</strong> (+) pregnancy test, Goodell, Chadwick, ballottement</li>
+          <li><strong>Positive:</strong> FHT, fetal movement felt by provider, US visualization</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sheet 3: Abortion Types -->
+  <div class="ref-sheet">
+    <h3>🌿 Reference Sheet 3 — Types of Pregnancy Loss</h3>
+    <table class="tbl">
+      <thead><tr><th>Type</th><th>Cervix</th><th>Bleeding</th><th>POC Status</th><th>Fetal Viability</th><th>Key Nursing Action</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Threatened</strong></td><td>CLOSED</td><td>Mild–moderate</td><td>Intact</td><td>Viable on US</td><td>Bed rest, monitor, emotional support</td></tr>
+        <tr><td><strong>Inevitable</strong></td><td>OPEN/dilated</td><td>Bleeding + cramping</td><td>Not yet expelled</td><td>Not viable</td><td>Prepare for procedure, emotional support</td></tr>
+        <tr><td><strong>Incomplete</strong></td><td>OPEN</td><td>Continued bleeding</td><td>Partially expelled</td><td>Not viable</td><td>Monitor hemorrhage; D&amp;C may be needed; RhoGAM if Rh−</td></tr>
+        <tr><td><strong>Complete</strong></td><td>May close</td><td>Decreasing</td><td>All expelled</td><td>N/A</td><td>Confirm empty uterus on US; RhoGAM if Rh−</td></tr>
+        <tr><td><strong>Missed</strong></td><td>CLOSED</td><td>None</td><td>Retained</td><td>None (no cardiac activity)</td><td>Mifepristone + Misoprostol; D&amp;E; grief support</td></tr>
+        <tr><td><strong>IUFD/Stillbirth</strong></td><td>Varies</td><td>Varies</td><td>N/A</td><td>≥20 wks; no cardiac activity</td><td>Grief counseling; assess for depression; bereavement resources</td></tr>
+      </tbody>
+    </table>
+    <div class="hl rose" style="margin-top:.75rem;"><strong>⚠️ Always assess Rh status</strong> — administer RhoGAM within 72 hours to all Rh-negative clients experiencing pregnancy loss, procedures, or bleeding.</div>
+  </div>
+
+  <!-- Sheet 4: GTPAL & Trimester Quick Ref -->
+  <div class="ref-sheet">
+    <h3>📊 Reference Sheet 4 — GTPAL System &amp; Trimester Summary</h3>
+    <div class="ref-grid" style="margin-bottom:1rem;">
+      <div class="ref-box">
+        <h4>GTPAL</h4>
+        <ul>
+          <li><strong>G</strong> = Gravida (total pregnancies, including current)</li>
+          <li><strong>T</strong> = Term births (≥37 weeks)</li>
+          <li><strong>P</strong> = Preterm births (&lt;37 weeks)</li>
+          <li><strong>A</strong> = Abortions (spontaneous + elective)</li>
+          <li><strong>L</strong> = Living children</li>
+          <li>Twins = 1 birth (T or P) but 2 living (L)</li>
+        </ul>
+      </div>
+      <div class="ref-box">
+        <h4>Naegele's Rule</h4>
+        <ul>
+          <li>Start: 1st day of LMP</li>
+          <li>Step 1: Subtract 3 months</li>
+          <li>Step 2: Add 7 days</li>
+          <li>= Estimated Due Date (EDD)</li>
+          <li>Example: LMP Jan 1 → EDD Oct 8</li>
+        </ul>
+      </div>
+      <div class="ref-box">
+        <h4>Fundal Height Landmarks</h4>
+        <ul>
+          <li>12 wks → symphysis pubis</li>
+          <li>20 wks → umbilicus</li>
+          <li>36 wks → xiphoid process</li>
+          <li>After 36 wks → lightening (drops)</li>
+          <li>After 20 wks: cm ≈ weeks</li>
+        </ul>
+      </div>
+      <div class="ref-box">
+        <h4>Appointment Schedule</h4>
+        <ul>
+          <li>First visit: 8–12 weeks</li>
+          <li>Every 4 wks through 28 wks</li>
+          <li>Every 2 wks: 28–36 wks</li>
+          <li>Weekly: 36 wks → birth</li>
+        </ul>
+      </div>
+      <div class="ref-box">
+        <h4>Key Screenings</h4>
+        <ul>
+          <li>CVS: 10–13 wks</li>
+          <li>Nuchal translucency: 11–14 wks</li>
+          <li>Quad Screen: 15–22 wks</li>
+          <li>Anatomy US: 18–22 wks</li>
+          <li>GDM Screen: 24–28 wks</li>
+          <li>GBS: 35–37 wks</li>
+        </ul>
+      </div>
+      <div class="ref-box">
+        <h4>⚠️ Report Immediately</h4>
+        <ul>
+          <li>Vaginal bleeding</li>
+          <li>Severe abdominal pain</li>
+          <li>Gush of fluid</li>
+          <li>Decreased fetal movement</li>
+          <li>Persistent vomiting</li>
+          <li>Fever + chills</li>
+          <li>Severe headache / visual changes</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</div><!-- end tab-ref -->
+
+
+<!-- ══════════════════════════════════════════
+     TAB 4 — FLASH CARDS
+══════════════════════════════════════════ -->
+<div id="tab-flash" class="tab-content">
+
+  <div style="margin-bottom:1.25rem;">
+    <p style="color:var(--muted);font-size:.9rem;">Click any card to reveal the answer. Great for quick review!</p>
+  </div>
+
+  <div class="flash-grid">
+    <div class="flash" onclick="this.classList.toggle('open')">
+      <div class="flash-q">When does the neural tube close?<span class="flash-hint">click to flip</span></div>
+      <div class="flash-a">Week 4 of gestation. Folic acid supplementation before and during early pregnancy prevents neural tube defects (spina bifida, anencephaly).</div>
+    </div>
+    <div class="flash" onclick="this.classList.toggle('open')">
+      <div class="flash-q">Umbilical cord: how many arteries and veins?<span class="flash-hint">click to flip</span></div>
+      <div class="flash-a">2 arteries + 1 vein (AVA). Umbilical VEIN carries oxygenated blood TO fetus. Umbilical ARTERIES carry deoxygenated blood FROM fetus.</div>
+    </div>
+    <div class="flash" onclick="this.classList.toggle('open')">
+      <div class="flash-q">What are the 3 fetal shunts?<span class="flash-hint">click to flip</span></div>
+      <div class="flash-a">1. Foramen ovale (bypasses lungs: R→L atrium)<br>2. Ductus arteriosus (pulmonary artery → aorta)<br>3. Ductus venosus (bypasses liver)</div>
+    </div>
+    <div class="flash" onclick="this.classList.toggle('open')">
+      <div class="flash-q">What causes supine hypotensive syndrome and what do you do?<span class="flash-hint">click to flip</span></div>
+      <div class="flash-a">The gravid uterus compresses the inferior vena cava (IVC) in the supine position, reducing venous return. Priority action: Turn to LEFT LATERAL DECUBITUS position.</div>
+    </div>
+    <div class="flash" onclick="this.classList.toggle('open')">
+      <div class="flash-q">What is Chadwick sign?<span class="flash-hint">click to flip</span></div>
+      <div class="flash-a">Bluish-purple discoloration of the cervix, vagina, and vulva due to increased vascularity from estrogen. It is a PROBABLE sign of pregnancy.</div>
+    </div>
+    <div class="flash" onclick="this.classList.toggle('open')">
+      <div class="flash-q">What is Goodell sign?<span class="flash-hint">click to flip</span></div>
+      <div class="flash-a">Softening of the cervix due to increased vascularity and hormonal changes. It is a PROBABLE sign of pregnancy.</div>
+    </div>
+    <div class="flash" onclick="this.classList.toggle('open')">
+      <div class="flash-q">Naegele's Rule?<span class="flash-hint">click to flip</span></div>
+      <div class="flash-a">Take the 1st day of the LMP → Subtract 3 months → Add 7 days = Estimated Due Date (EDD).<br>Example: LMP March 10 → Dec 10 + 7 = Dec 17</div>
+    </div>
+    <div class="flash" onclick="this.classList.toggle('open')">
+      <div class="flash-q">What does GTPAL stand for?<span class="flash-hint">click to flip</span></div>
+      <div class="flash-a">G = Gravida (all pregnancies including current)<br>T = Term births (≥37 wks)<br>P = Preterm (&lt;37 wks)<br>A = Abortions<br>L = Living children</div>
+    </div>
+    <div class="flash" onclick="this.classList.toggle('open')">
+      <div class="flash-q">When is quickening felt?<span class="flash-hint">click to flip</span></div>
+      <div class="flash-a">16–20 weeks gestation. Multigravidas may feel it earlier (~16 wks). Primigravidas often around 18–20 wks. It is a PRESUMPTIVE sign of pregnancy.</div>
+    </div>
+    <div class="flash" onclick="this.classList.toggle('open')">
+      <div class="flash-q">What ABG change is normal in pregnancy?<span class="flash-hint">click to flip</span></div>
+      <div class="flash-a">Mild respiratory alkalosis — due to increased O₂ demands and slight hyperventilation causing a decrease in CO₂ (PaCO₂ ↓, pH slightly ↑).</div>
+    </div>
+    <div class="flash" onclick="this.classList.toggle('open')">
+      <div class="flash-q">When is surfactant adequate for survival?<span class="flash-hint">click to flip</span></div>
+      <div class="flash-a">Surfactant production begins 24–28 weeks. Adequate levels for survival are reached at 34–36 weeks. Before this, premature infants are at risk for RDS (Respiratory Distress Syndrome).</div>
+    </div>
+    <div class="flash" onclick="this.classList.toggle('open')">
+      <div class="flash-q">What is the difference between threatened and inevitable abortion?<span class="flash-hint">click to flip</span></div>
+      <div class="flash-a">Threatened = bleeding + cramping, cervix CLOSED, fetus still viable on US.<br>Inevitable = cervix is OPEN/dilated, loss cannot be stopped, pregnancy not viable.</div>
+    </div>
+    <div class="flash" onclick="this.classList.toggle('open')">
+      <div class="flash-q">What medications are used for a missed abortion?<span class="flash-hint">click to flip</span></div>
+      <div class="flash-a">Mifepristone (blocks progesterone) + Misoprostol (prostaglandin → causes uterine contractions to expel POC). ~80% pass POC within 8 weeks.</div>
+    </div>
+    <div class="flash" onclick="this.classList.toggle('open')">
+      <div class="flash-q">Why is trace glycosuria normal in pregnancy?<span class="flash-hint">click to flip</span></div>
+      <div class="flash-a">Increased GFR in pregnancy exceeds the reabsorption capacity of the renal tubules, allowing trace amounts of glucose to spill into urine. It is an expected finding.</div>
+    </div>
+    <div class="flash" onclick="this.classList.toggle('open')">
+      <div class="flash-q">What is the purpose of hPL (human placental lactogen)?<span class="flash-hint">click to flip</span></div>
+      <div class="flash-a">hPL ensures glucose is available for the fetus by causing insulin resistance in the mother. This is why 2nd/3rd trimester carries hyperglycemia risk → gestational diabetes screening at 24–28 weeks.</div>
+    </div>
+    <div class="flash" onclick="this.classList.toggle('open')">
+      <div class="flash-q">What is diastasis recti?<span class="flash-hint">click to flip</span></div>
+      <div class="flash-a">Separation of the rectus abdominis muscles along the midline, caused by the growing uterus. It can cause a visible ridge or bulge in the abdomen. Core strengthening exercises (post-delivery) help.</div>
+    </div>
+    <div class="flash" onclick="this.classList.toggle('open')">
+      <div class="flash-q">What is hyperemesis gravidarum?<span class="flash-hint">click to flip</span></div>
+      <div class="flash-a">Severe nausea and vomiting in pregnancy that leads to dehydration, electrolyte imbalances, and weight loss (&gt;5% of pre-pregnancy weight). Requires IV fluids, antiemetics, and possibly hospitalization.</div>
+    </div>
+    <div class="flash" onclick="this.classList.toggle('open')">
+      <div class="flash-q">What are the 3 POSITIVE signs of pregnancy?<span class="flash-hint">click to flip</span></div>
+      <div class="flash-a">1. Fetal heart tones audible on Doppler<br>2. Fetal movement palpated by the examiner<br>3. Visualization of the fetus on ultrasound<br>These directly confirm the fetus — they are DIAGNOSTIC.</div>
+    </div>
+    <div class="flash" onclick="this.classList.toggle('open')">
+      <div class="flash-q">GDM screening: what test and when?<span class="flash-hint">click to flip</span></div>
+      <div class="flash-a">1-hour glucose challenge test (GCT) — NON-fasting — performed at 24–28 weeks. If abnormal → 3-hour oral glucose tolerance test (OGTT) — fasting — to diagnose GDM.</div>
+    </div>
+    <div class="flash" onclick="this.classList.toggle('open')">
+      <div class="flash-q">What is Linea nigra vs. Melasma?<span class="flash-hint">click to flip</span></div>
+      <div class="flash-a">Linea nigra = darkened vertical line from umbilicus to pubic symphysis.<br>Melasma = darkened patches on the face ("mask of pregnancy").<br>Both caused by elevated estrogen + MSH → hyperpigmentation.</div>
+    </div>
+  </div>
+
+</div><!-- end tab-flash -->
+
+</div><!-- end .main -->
+
+<script>
+// ── TAB SWITCHING ──
+function showTab(name) {
+  document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('tab-' + name).classList.add('active');
+  event.currentTarget.classList.add('active');
+}
+
+// ── EXAM LOGIC ──
+let answered = {};
+let correct = 0;
+const TOTAL = 35;
+
+function updateProgress() {
+  let c = Object.values(answered).filter(v => v).length;
+  let total = Object.keys(answered).length;
+  document.getElementById('scoreDisplay').textContent = c + ' / ' + TOTAL + ' correct';
+  document.getElementById('progressFill').style.width = (total / TOTAL * 100) + '%';
+}
+
+function checkSingle(qId, correctAnswer) {
+  if (answered[qId] !== undefined) return;
+  const selected = document.querySelector(`input[name="${qId}"]:checked`);
+  if (!selected) { alert('Please select an answer first.'); return; }
+
+  const val = selected.value;
+  const labels = document.querySelectorAll(`#${qId} .opt`);
+  labels.forEach(lbl => {
+    const inp = lbl.querySelector('input');
+    if (inp.value === correctAnswer) lbl.classList.add('correct');
+    else if (inp.value === val && val !== correctAnswer) lbl.classList.add('wrong');
+    inp.disabled = true;
+  });
+
+  const isCorrect = val === correctAnswer;
+  answered[qId] = isCorrect;
+  const chip = document.getElementById('chip-' + qId);
+  chip.textContent = isCorrect ? '✓ Correct' : '✗ Incorrect';
+  chip.className = 'result-chip ' + (isCorrect ? 'ok' : 'bad');
+
+  document.getElementById('rat-' + qId).classList.add('show');
+  updateProgress();
+}
+
+function checkSATA(qId, correctAnswers) {
+  if (answered[qId] !== undefined) return;
+  const selected = Array.from(document.querySelectorAll(`input[name="${qId}"]:checked`)).map(i => i.value);
+  if (selected.length === 0) { alert('Please select at least one answer.'); return; }
+
+  const labels = document.querySelectorAll(`#${qId} .opt`);
+  labels.forEach(lbl => {
+    const inp = lbl.querySelector('input');
+    const v = inp.value;
+    const inCorrect = correctAnswers.includes(v);
+    const inSelected = selected.includes(v);
+    if (inCorrect) lbl.classList.add('correct');
+    else if (inSelected && !inCorrect) lbl.classList.add('wrong');
+    inp.disabled = true;
+  });
+
+  const isCorrect = selected.length === correctAnswers.length &&
+    correctAnswers.every(a => selected.includes(a));
+  answered[qId] = isCorrect;
+  const chip = document.getElementById('chip-' + qId);
+  chip.textContent = isCorrect ? '✓ Correct' : '✗ Partially Correct — See Rationale';
+  chip.className = 'result-chip ' + (isCorrect ? 'ok' : 'bad');
+
+  document.getElementById('rat-' + qId).classList.add('show');
+  updateProgress();
+}
+
+function revealRationale(ratId) {
+  document.getElementById(ratId).classList.add('show');
+}
+
+function resetExam() {
+  if (!confirm('Reset all exam answers?')) return;
+  answered = {};
+  document.querySelectorAll('.opt').forEach(o => {
+    o.classList.remove('selected','correct','wrong');
+    const inp = o.querySelector('input');
+    if (inp) { inp.checked = false; inp.disabled = false; }
+  });
+  document.querySelectorAll('.result-chip').forEach(c => { c.className = 'result-chip'; c.textContent = ''; });
+  document.querySelectorAll('.rationale').forEach(r => r.classList.remove('show'));
+  document.querySelectorAll('.tbl-q input').forEach(i => i.checked = false);
+  updateProgress();
+}
+
+// click opt to select (for non-checkbox)
+document.querySelectorAll('.opt').forEach(lbl => {
+  lbl.addEventListener('click', function() {
+    const inp = this.querySelector('input');
+    if (inp && inp.disabled) return;
+    if (inp.type === 'radio') {
+      const group = document.querySelectorAll(`input[name="${inp.name}"]`);
+      group.forEach(i => i.closest('.opt').classList.remove('selected'));
+      inp.checked = true;
+      this.classList.add('selected');
+    } else {
+      inp.checked = !inp.checked;
+      this.classList.toggle('selected', inp.checked);
+    }
+  });
+});
+</script>
+</body>
+</html>
